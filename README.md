@@ -20,7 +20,7 @@ Portuguese invoice checks in one file each, with no dependencies: **NIF/NIPC** c
 
 **Node 18+:** copy `src/pt-fiscal-check.mjs` into your project, or `npm install github:TheW2Collective/pt-fiscal-check#v1.0.0`, then `import { checkQr } from 'pt-fiscal-check'`.
 
-**Python 3.8+:** copy `pt_fiscal_check.py`.
+**Python 3.9+:** copy `pt_fiscal_check.py`.
 
 ```python
 import pt_fiscal_check as pfc
@@ -67,7 +67,7 @@ Issue codes are stable and listed in `tests/cases.json`; the words may improve.
 
 ## Tests
 
-`node --test` and `python3 -m unittest discover -s tests` run the same `tests/cases.json`: the seven worked examples from the AT specification, 38 made-up invoices whose expected results were worked out by hand first (the arithmetic is in `tests/make_cases.py`), ATCUD, checklist and simplified-invoice cases, and NIFs that are either the specification's examples, patterned numbers made up for the tests, or the published numbers of public bodies. No private person's number is used. `tests/messages.json` holds the Python engine's exact words, so the JavaScript must match them letter for letter. GitHub Actions runs both suites on Node 18 and 22 and Python 3.8 and 3.12.
+`node --test` and `python3 -m unittest discover -s tests` run the same `tests/cases.json`: the seven worked examples from the AT specification, 38 made-up invoices whose expected results were worked out by hand first (the arithmetic is in `tests/make_cases.py`), ATCUD, checklist and simplified-invoice cases, and NIFs that are either the specification's examples, patterned numbers made up for the tests, or the published numbers of public bodies. No private person's number is used. `tests/messages.json` holds the Python engine's exact words, so the JavaScript must match them letter for letter. GitHub Actions runs both suites on Node 18 and 22 and Python 3.9 and 3.13.
 
 ## Sources and upkeep
 

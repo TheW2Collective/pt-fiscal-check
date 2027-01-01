@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""pt-fiscal-check: Portuguese NIF/NIPC, ATCUD and invoice QR code checks. One file, Python 3.8+, standard library only.
+"""pt-fiscal-check: Portuguese NIF/NIPC, ATCUD and invoice QR code checks. One file, Python 3.9+, standard library only.
 MIT licence, (c) 2027 The W2 Collective. https://github.com/TheW2Collective/pt-fiscal-check
 
   check_nif(n)                 -> (ok, code, kind)      NIF/NIPC check digit and the type its first digits give
