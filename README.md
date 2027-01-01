@@ -101,7 +101,7 @@ Read on 1 January 2027: the AT [QR code technical specifications](https://info.p
 
 The AT specification has been at version 1.1 since October 2020. VAT rates live in one `RATES` table per file; a new rate is a new row with its start date, plus a case in `tests/make_cases.py`. We re-read the specification and the rates every January and July.
 
-Made by [The W2 Collective](https://thew2collective.com/), a software studio in Funchal, Madeira. MIT licence.
+Made by [The W2 Collective](https://thew2collective.com/), a software company in Funchal, Madeira. MIT licence.
 
 ---
 
@@ -166,4 +166,4 @@ Um dígito de controlo certo quer dizer que o NIF está bem escrito, não que ex
 
 `node --test` e `python3 -m unittest discover -s tests` correm o mesmo `tests/cases.json`: os sete exemplos da especificação da AT, 38 faturas inventadas com os resultados calculados à mão primeiro, casos de ATCUD, de requisitos e de fatura simplificada, e NIF que são exemplos da especificação, números inventados para os testes ou números publicados de entidades públicas. Nenhum número de um particular. Fontes lidas a 1 de janeiro de 2027, com as ligações na secção em inglês acima.
 
-Feito pela [The W2 Collective](https://thew2collective.com/), estúdio de software no Funchal. Licença MIT.
+Feito pela [The W2 Collective](https://thew2collective.com/), empresa de software no Funchal, Madeira. Licença MIT.
