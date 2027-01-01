@@ -28,7 +28,7 @@ import re
 from datetime import date
 from decimal import Decimal, ROUND_HALF_UP
 
-__version__ = '1.0.0'
+__version__ = '1.1.0'
 CHECKED = '2027-01-01'      # sources last read (the AT QR specification PDF: v1.1, unchanged since 24 Dec 2026)
 
 # ---------------------------------------------------------------------------------------------------------------

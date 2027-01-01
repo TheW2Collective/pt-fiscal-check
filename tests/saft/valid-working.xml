@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AuditFile xmlns="urn:OECD:StandardAuditFile-Tax:PT_1.04_01">
+  <Header>
+    <AuditFileVersion>1.04_01</AuditFileVersion>
+    <CompanyID>Funchal 512345678</CompanyID>
+    <TaxRegistrationNumber>512345678</TaxRegistrationNumber>
+    <TaxAccountingBasis>F</TaxAccountingBasis>
+    <CompanyName>Oficina Exemplo, Lda</CompanyName>
+    <BusinessName>Oficina Exemplo</BusinessName>
+    <CompanyAddress>
+      <StreetName>Rua do Exemplo</StreetName>
+      <AddressDetail>Rua do Exemplo, 1</AddressDetail>
+      <City>Funchal</City>
+      <PostalCode>9000-000</PostalCode>
+      <Region>Madeira</Region>
+      <Country>PT</Country>
+    </CompanyAddress>
+    <FiscalYear>2026</FiscalYear>
+    <StartDate>2026-11-01</StartDate>
+    <EndDate>2026-11-30</EndDate>
+    <CurrencyCode>EUR</CurrencyCode>
+    <DateCreated>2026-12-02</DateCreated>
+    <TaxEntity>Global</TaxEntity>
+    <ProductCompanyTaxID>599999993</ProductCompanyTaxID>
+    <SoftwareCertificateNumber>9999</SoftwareCertificateNumber>
+    <ProductID>FaturaExemplo/Software Exemplo, Lda</ProductID>
+    <ProductVersion>1.0</ProductVersion>
+    <HeaderComment>Ficheiro sintético de teste (pt-fiscal-check)</HeaderComment>
+  </Header>
+  <MasterFiles>
+    <Customer>
+      <CustomerID>C1</CustomerID>
+      <AccountID>Desconhecido</AccountID>
+      <CustomerTaxID>502237490</CustomerTaxID>
+      <CompanyName>Instituto Nacional de Estatística, I.P.</CompanyName>
+      <BillingAddress>
+        <AddressDetail>Av. António José de Almeida</AddressDetail>
+        <City>Lisboa</City>
+        <PostalCode>1000-043</PostalCode>
+        <Country>PT</Country>
+      </BillingAddress>
+      <SelfBillingIndicator>0</SelfBillingIndicator>
+    </Customer>
+    <Customer>
+      <CustomerID>C2</CustomerID>
+      <AccountID>Desconhecido</AccountID>
+      <CustomerTaxID>511217315</CustomerTaxID>
+      <CompanyName>Câmara Municipal do Funchal</CompanyName>
+      <BillingAddress>
+        <AddressDetail>Praça do Município</AddressDetail>
+        <City>Funchal</City>
+        <PostalCode>9004-512</PostalCode>
+        <Country>PT</Country>
+      </BillingAddress>
+      <SelfBillingIndicator>0</SelfBillingIndicator>
+    </Customer>
+    <Customer>
+      <CustomerID>C3</CustomerID>
+      <AccountID>Desconhecido</AccountID>
+      <CustomerTaxID>999999990</CustomerTaxID>
+      <CompanyName>Consumidor final</CompanyName>
+      <BillingAddress>
+        <AddressDetail>Desconhecido</AddressDetail>
+        <City>Desconhecido</City>
+        <PostalCode>Desconhecido</PostalCode>
+        <Country>PT</Country>
+      </BillingAddress>
+      <SelfBillingIndicator>0</SelfBillingIndicator>
+    </Customer>
+    <Customer>
+      <CustomerID>C4</CustomerID>
+      <AccountID>Desconhecido</AccountID>
+      <CustomerTaxID>ESX9999999X</CustomerTaxID>
+      <CompanyName>Cliente Exemplo Madrid, S.L.</CompanyName>
+      <BillingAddress>
+        <AddressDetail>Calle Ejemplo 1</AddressDetail>
+        <City>Madrid</City>
+        <PostalCode>28001</PostalCode>
+        <Country>ES</Country>
+      </BillingAddress>
+      <SelfBillingIndicator>0</SelfBillingIndicator>
+    </Customer>
+    <Product>
+      <ProductType>P</ProductType>
+      <ProductCode>P1</ProductCode>
+      <ProductDescription>Leitor de etiquetas NFC (exemplo)</ProductDescription>
+      <ProductNumberCode>P1</ProductNumberCode>
+    </Product>
+    <Product>
+      <ProductType>S</ProductType>
+      <ProductCode>S1</ProductCode>
+      <ProductDescription>Horas de configuração (exemplo)</ProductDescription>
+      <ProductNumberCode>S1</ProductNumberCode>
+    </Product>
+    <Product>
+      <ProductType>S</ProductType>
+      <ProductCode>S2</ProductCode>
+      <ProductDescription>Alojamento mensal (exemplo)</ProductDescription>
+      <ProductNumberCode>S2</ProductNumberCode>
+    </Product>
+    <TaxTable>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT</TaxCountryRegion>
+        <TaxCode>RED</TaxCode>
+        <Description>Taxa reduzida PT</Description>
+        <TaxPercentage>6</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT</TaxCountryRegion>
+        <TaxCode>INT</TaxCode>
+        <Description>Taxa intermédia PT</Description>
+        <TaxPercentage>13</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT</TaxCountryRegion>
+        <TaxCode>NOR</TaxCode>
+        <Description>Taxa normal PT</Description>
+        <TaxPercentage>23</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-MA</TaxCountryRegion>
+        <TaxCode>RED</TaxCode>
+        <Description>Taxa reduzida PT-MA</Description>
+        <TaxPercentage>4</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-MA</TaxCountryRegion>
+        <TaxCode>INT</TaxCode>
+        <Description>Taxa intermédia PT-MA</Description>
+        <TaxPercentage>12</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-MA</TaxCountryRegion>
+        <TaxCode>NOR</TaxCode>
+        <Description>Taxa normal PT-MA</Description>
+        <TaxPercentage>22</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-AC</TaxCountryRegion>
+        <TaxCode>RED</TaxCode>
+        <Description>Taxa reduzida PT-AC</Description>
+        <TaxPercentage>4</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-AC</TaxCountryRegion>
+        <TaxCode>INT</TaxCode>
+        <Description>Taxa intermédia PT-AC</Description>
+        <TaxPercentage>9</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-AC</TaxCountryRegion>
+        <TaxCode>NOR</TaxCode>
+        <Description>Taxa normal PT-AC</Description>
+        <TaxPercentage>16</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT</TaxCountryRegion>
+        <TaxCode>ISE</TaxCode>
+        <Description>Isento</Description>
+        <TaxPercentage>0</TaxPercentage>
+      </TaxTableEntry>
+    </TaxTable>
+  </MasterFiles>
+  <SourceDocuments>
+    <WorkingDocuments>
+      <NumberOfEntries>2</NumberOfEntries>
+      <TotalDebit>0.00</TotalDebit>
+      <TotalCredit>990.00</TotalCredit>
+      <WorkDocument>
+        <DocumentNumber>OR E/1</DocumentNumber>
+        <ATCUD>NBCD6FG2-1</ATCUD>
+        <DocumentStatus>
+          <WorkStatus>N</WorkStatus>
+          <WorkStatusDate>2026-11-05T10:00:00</WorkStatusDate>
+          <SourceID>operador1</SourceID>
+          <SourceBilling>P</SourceBilling>
+        </DocumentStatus>
+        <Hash>0Q0nElt+ia3r+k7qfn3VmtqvyX+pexWTGrCs2+xCP0NVc+L6dcXK4bpxuf07igXJ43dE1BLTZrRzGkt/zQxquFEeLMVSLPKYSdvsLZ3z/P70VBHG9jcdD/teuXlcrqoHszYqtF/zGTOMeSKgzFUOSHQwjLEh1uCtrgaxeb/g+b8=</Hash>
+        <HashControl>1</HashControl>
+        <Period>11</Period>
+        <WorkDate>2026-11-05</WorkDate>
+        <WorkType>OR</WorkType>
+        <SourceID>operador1</SourceID>
+        <SystemEntryDate>2026-11-05T09:00:00</SystemEntryDate>
+        <CustomerID>C1</CustomerID>
+        <Line>
+          <LineNumber>1</LineNumber>
+          <ProductCode>S1</ProductCode>
+          <ProductDescription>Horas de configuração (exemplo)</ProductDescription>
+          <Quantity>10</Quantity>
+          <UnitOfMeasure>UN</UnitOfMeasure>
+          <UnitPrice>45.00</UnitPrice>
+          <TaxPointDate>2026-11-05</TaxPointDate>
+          <Description>Horas de configuração (exemplo)</Description>
+          <CreditAmount>450.00</CreditAmount>
+          <Tax>
+            <TaxType>IVA</TaxType>
+            <TaxCountryRegion>PT</TaxCountryRegion>
+            <TaxCode>NOR</TaxCode>
+            <TaxPercentage>23</TaxPercentage>
+          </Tax>
+        </Line>
+        <DocumentTotals>
+          <TaxPayable>103.50</TaxPayable>
+          <NetTotal>450.00</NetTotal>
+          <GrossTotal>553.50</GrossTotal>
+        </DocumentTotals>
+      </WorkDocument>
+      <WorkDocument>
+        <DocumentNumber>PF F/1</DocumentNumber>
+        <ATCUD>PGHJ7KL3-1</ATCUD>
+        <DocumentStatus>
+          <WorkStatus>N</WorkStatus>
+          <WorkStatusDate>2026-11-12T10:00:00</WorkStatusDate>
+          <SourceID>operador1</SourceID>
+          <SourceBilling>P</SourceBilling>
+        </DocumentStatus>
+        <Hash>zsZRCmnmxuMLn08WJcxjvc9Xxe1dMcWnTU8JcdRJMp5ZhcvNMhJFb0OrYAgm28/MK7hEv0RBmOmuwhz3hhgrwmscBCG8lpPmcVeU5stFInsXB798nW36GJqooP3syvCi9VMwUcLY7O07yzRLidom3qYaJ97/FTu3yaC3jMO0tdk=</Hash>
+        <HashControl>1</HashControl>
+        <Period>11</Period>
+        <WorkDate>2026-11-12</WorkDate>
+        <WorkType>PF</WorkType>
+        <SourceID>operador1</SourceID>
+        <SystemEntryDate>2026-11-12T09:00:00</SystemEntryDate>
+        <CustomerID>C2</CustomerID>
+        <Line>
+          <LineNumber>1</LineNumber>
+          <ProductCode>S2</ProductCode>
+          <ProductDescription>Alojamento mensal (exemplo)</ProductDescription>
+          <Quantity>12</Quantity>
+          <UnitOfMeasure>UN</UnitOfMeasure>
+          <UnitPrice>25.00</UnitPrice>
+          <TaxPointDate>2026-11-12</TaxPointDate>
+          <Description>Alojamento mensal (exemplo)</Description>
+          <CreditAmount>300.00</CreditAmount>
+          <Tax>
+            <TaxType>IVA</TaxType>
+            <TaxCountryRegion>PT-MA</TaxCountryRegion>
+            <TaxCode>NOR</TaxCode>
+            <TaxPercentage>22</TaxPercentage>
+          </Tax>
+        </Line>
+        <Line>
+          <LineNumber>2</LineNumber>
+          <ProductCode>P1</ProductCode>
+          <ProductDescription>Leitor de etiquetas NFC (exemplo)</ProductDescription>
+          <Quantity>3</Quantity>
+          <UnitOfMeasure>UN</UnitOfMeasure>
+          <UnitPrice>80.00</UnitPrice>
+          <TaxPointDate>2026-11-12</TaxPointDate>
+          <Description>Leitor de etiquetas NFC (exemplo)</Description>
+          <CreditAmount>240.00</CreditAmount>
+          <Tax>
+            <TaxType>IVA</TaxType>
+            <TaxCountryRegion>PT-MA</TaxCountryRegion>
+            <TaxCode>INT</TaxCode>
+            <TaxPercentage>12</TaxPercentage>
+          </Tax>
+        </Line>
+        <DocumentTotals>
+          <TaxPayable>94.80</TaxPayable>
+          <NetTotal>540.00</NetTotal>
+          <GrossTotal>634.80</GrossTotal>
+        </DocumentTotals>
+      </WorkDocument>
+    </WorkingDocuments>
+  </SourceDocuments>
+</AuditFile>

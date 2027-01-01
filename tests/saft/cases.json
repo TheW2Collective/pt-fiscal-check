@@ -1,0 +1,389 @@
+{
+ "generated_by": "tests/saft/make_saft.py",
+ "valid": [
+  "valid-sales.xml",
+  "valid-movement.xml",
+  "valid-working.xml",
+  "valid-payments.xml",
+  "valid-all.xml"
+ ],
+ "broken": [
+  {
+   "file": "broken/namespace.xml",
+   "codes": [
+    "namespace"
+   ],
+   "xsd_valid": false,
+   "fault": "Namespace of version 1.03_01"
+  },
+  {
+   "file": "broken/missing-atcud.xml",
+   "codes": [
+    "missing-element"
+   ],
+   "xsd_valid": false,
+   "fault": "FT A/1 has no ATCUD"
+  },
+  {
+   "file": "broken/order.xml",
+   "codes": [
+    "order"
+   ],
+   "xsd_valid": false,
+   "fault": "InvoiceDate before Period in FT A/1"
+  },
+  {
+   "file": "broken/unexpected-element.xml",
+   "codes": [
+    "unexpected-element"
+   ],
+   "xsd_valid": false,
+   "fault": "An element the XSD does not know, in Header"
+  },
+  {
+   "file": "broken/too-many.xml",
+   "codes": [
+    "too-many"
+   ],
+   "xsd_valid": false,
+   "fault": "Hash twice in FT A/1"
+  },
+  {
+   "file": "broken/value-empty.xml",
+   "codes": [
+    "value-empty"
+   ],
+   "xsd_valid": false,
+   "fault": "Empty CompanyName in Header"
+  },
+  {
+   "file": "broken/value-enum.xml",
+   "codes": [
+    "value-enum"
+   ],
+   "xsd_valid": false,
+   "fault": "InvoiceStatus \"X\""
+  },
+  {
+   "file": "broken/value-pattern.xml",
+   "codes": [
+    "value-pattern"
+   ],
+   "xsd_valid": false,
+   "fault": "Customer country \"Portugal\""
+  },
+  {
+   "file": "broken/value-date.xml",
+   "codes": [
+    "value-date"
+   ],
+   "xsd_valid": false,
+   "fault": "30 February as TaxPointDate"
+  },
+  {
+   "file": "broken/value-datetime.xml",
+   "codes": [
+    "value-datetime"
+   ],
+   "xsd_valid": false,
+   "fault": "SystemEntryDate with a space instead of T"
+  },
+  {
+   "file": "broken/value-decimal.xml",
+   "codes": [
+    "value-decimal"
+   ],
+   "xsd_valid": false,
+   "fault": "UnitPrice with a decimal comma"
+  },
+  {
+   "file": "broken/value-integer.xml",
+   "codes": [
+    "value-integer"
+   ],
+   "xsd_valid": false,
+   "fault": "LineNumber \"1a\""
+  },
+  {
+   "file": "broken/value-length.xml",
+   "codes": [
+    "value-length"
+   ],
+   "xsd_valid": false,
+   "fault": "ProductDescription over 200 characters"
+  },
+  {
+   "file": "broken/value-range.xml",
+   "codes": [
+    "value-range"
+   ],
+   "xsd_valid": false,
+   "fault": "Negative Quantity"
+  },
+  {
+   "file": "broken/unexpected-text.xml",
+   "codes": [
+    "unexpected-text"
+   ],
+   "xsd_valid": false,
+   "fault": "Loose text inside a Line"
+  },
+  {
+   "file": "broken/xml-malformed.xml",
+   "codes": [
+    "xml-malformed"
+   ],
+   "xsd_valid": false,
+   "fault": "A bare \"&\" in CompanyName"
+  },
+  {
+   "file": "broken/duplicate-key.xml",
+   "codes": [
+    "duplicate-key"
+   ],
+   "xsd_valid": false,
+   "fault": "Customer C2 twice"
+  },
+  {
+   "file": "broken/missing-reference.xml",
+   "codes": [
+    "missing-reference"
+   ],
+   "xsd_valid": false,
+   "fault": "FT A/2 for customer C9, not in MasterFiles"
+  },
+  {
+   "file": "broken/header-nif.xml",
+   "codes": [
+    "header-nif"
+   ],
+   "xsd_valid": true,
+   "fault": "Company NIF with a wrong check digit"
+  },
+  {
+   "file": "broken/header-companyid.xml",
+   "codes": [
+    "header-companyid"
+   ],
+   "xsd_valid": true,
+   "fault": "CompanyID a NIF with a wrong check digit"
+  },
+  {
+   "file": "broken/header-period.xml",
+   "codes": [
+    "header-period"
+   ],
+   "xsd_valid": true,
+   "fault": "StartDate after EndDate"
+  },
+  {
+   "file": "broken/header-fiscal-year.xml",
+   "codes": [
+    "header-fiscal-year"
+   ],
+   "xsd_valid": true,
+   "fault": "FiscalYear 2025 for November 2026"
+  },
+  {
+   "file": "broken/customer-nif.xml",
+   "codes": [
+    "customer-nif"
+   ],
+   "xsd_valid": true,
+   "fault": "Portuguese customer NIF with a wrong check digit"
+  },
+  {
+   "file": "broken/date-outside-period.xml",
+   "codes": [
+    "date-outside-period"
+   ],
+   "xsd_valid": true,
+   "fault": "FT A/1 dated before the file period"
+  },
+  {
+   "file": "broken/atcud-zero.xml",
+   "codes": [
+    "atcud-zero"
+   ],
+   "xsd_valid": true,
+   "fault": "ATCUD \"0\" on a 2026 invoice"
+  },
+  {
+   "file": "broken/atcud-seq.xml",
+   "codes": [
+    "atcud-seq"
+   ],
+   "xsd_valid": true,
+   "fault": "ATCUD number 7 on FT A/2"
+  },
+  {
+   "file": "broken/atcud-short.xml",
+   "codes": [
+    "atcud-short"
+   ],
+   "xsd_valid": true,
+   "fault": "ATCUD validation code of 5 characters"
+  },
+  {
+   "file": "broken/atcud-format.xml",
+   "codes": [
+    "atcud-format"
+   ],
+   "xsd_valid": true,
+   "fault": "ATCUD without the hyphen"
+  },
+  {
+   "file": "broken/atcud-series-code.xml",
+   "codes": [
+    "atcud-series-code"
+   ],
+   "xsd_valid": true,
+   "fault": "Two validation codes in series FT A"
+  },
+  {
+   "file": "broken/hash-length.xml",
+   "codes": [
+    "hash-length"
+   ],
+   "xsd_valid": true,
+   "fault": "Hash cut to 171 characters"
+  },
+  {
+   "file": "broken/hash-zero.xml",
+   "codes": [
+    "hash-zero"
+   ],
+   "xsd_valid": true,
+   "fault": "Hash \"0\" in a certified program's file"
+  },
+  {
+   "file": "broken/hash-format.xml",
+   "codes": [
+    "hash-format"
+   ],
+   "xsd_valid": true,
+   "fault": "Hash with a character outside Base64"
+  },
+  {
+   "file": "broken/tax-rate.xml",
+   "codes": [
+    "tax-rate"
+   ],
+   "xsd_valid": true,
+   "fault": "Madeira standard rate written as 23"
+  },
+  {
+   "file": "broken/tax-ise-rate.xml",
+   "codes": [
+    "tax-ise-rate",
+    "assert-exemption-rate"
+   ],
+   "xsd_valid": true,
+   "fault": "ISE line at 23 %"
+  },
+  {
+   "file": "broken/tax-not-in-table.xml",
+   "codes": [
+    "tax-not-in-table"
+   ],
+   "xsd_valid": true,
+   "fault": "PT-AC INT used but not in the TaxTable"
+  },
+  {
+   "file": "broken/assert-exemption-rate.xml",
+   "codes": [
+    "assert-exemption-rate"
+   ],
+   "xsd_valid": true,
+   "fault": "Rate 0 with no exemption reason"
+  },
+  {
+   "file": "broken/assert-exemption-pair.xml",
+   "codes": [
+    "assert-exemption-pair"
+   ],
+   "xsd_valid": true,
+   "fault": "Exemption reason without its code"
+  },
+  {
+   "file": "broken/assert-taxbase.xml",
+   "codes": [
+    "assert-taxbase"
+   ],
+   "xsd_valid": true,
+   "fault": "TaxBase on a line with a price"
+  },
+  {
+   "file": "broken/assert-rc-tax.xml",
+   "codes": [
+    "assert-rc-tax"
+   ],
+   "xsd_valid": true,
+   "fault": "RC receipt line without Tax"
+  },
+  {
+   "file": "broken/totals-gross.xml",
+   "codes": [
+    "totals-gross"
+   ],
+   "xsd_valid": true,
+   "fault": "GrossTotal with an extra leading digit"
+  },
+  {
+   "file": "broken/section-entries.xml",
+   "codes": [
+    "section-entries"
+   ],
+   "xsd_valid": true,
+   "fault": "NumberOfEntries one too many"
+  },
+  {
+   "file": "broken/section-credit.xml",
+   "codes": [
+    "section-credit"
+   ],
+   "xsd_valid": true,
+   "fault": "TotalCredit counts the cancelled FT A/4"
+  },
+  {
+   "file": "broken/section-debit.xml",
+   "codes": [
+    "section-debit"
+   ],
+   "xsd_valid": true,
+   "fault": "TotalDebit left at 0.00"
+  },
+  {
+   "file": "broken/section-lines.xml",
+   "codes": [
+    "section-lines"
+   ],
+   "xsd_valid": true,
+   "fault": "NumberOfMovementLines 4 for 3 lines"
+  },
+  {
+   "file": "broken/section-quantity.xml",
+   "codes": [
+    "section-quantity"
+   ],
+   "xsd_valid": true,
+   "fault": "TotalQuantityIssued off by one"
+  },
+  {
+   "file": "broken/series-gap.xml",
+   "codes": [
+    "series-gap"
+   ],
+   "xsd_valid": true,
+   "fault": "FT A/4 numbered 5"
+  },
+  {
+   "file": "broken/series-date-order.xml",
+   "codes": [
+    "series-date-order"
+   ],
+   "xsd_valid": true,
+   "fault": "FT A/2 dated after FT A/3"
+  }
+ ]
+}

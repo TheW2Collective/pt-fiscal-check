@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pt-fiscal-check: verificar NIF, ATCUD e código QR da fatura</title>
-<meta name="description" content="Cole o texto do código QR de uma fatura portuguesa, um ATCUD ou um NIF: a verificação corre no seu navegador e nada é enviado. Código aberto, licença MIT.">
+<title>pt-fiscal-check: verificar NIF, ATCUD, código QR da fatura e SAF-T</title>
+<meta name="description" content="Cole o texto do código QR de uma fatura portuguesa, um ATCUD ou um NIF, ou abra um ficheiro SAF-T (PT): a verificação corre no seu navegador e nada é enviado. Código aberto, licença MIT.">
 <link rel="canonical" href="https://thew2collective.github.io/pt-fiscal-check/">
 <style>
   :root { --ink: #1d1d1f; --muted: #5b5b63; --line: #e3e3e8; --bg: #ffffff; --soft: #f6f6f8; --ok: #1f7a3d; --warn: #8a5a00; --err: #b3261e; --accent: #1f4fd1; }
@@ -40,17 +40,28 @@
   .warning { color: var(--warn); } li.warning { border-left-color: var(--warn); }
   .info { color: var(--muted); }
   .ok { color: var(--ok); }
+  .drop { border: 1.5px dashed #c9c9d1; border-radius: 10px; background: var(--soft); padding: 28px 16px; text-align: center; color: var(--muted); }
+  .drop.over { border-color: var(--accent); background: #eef2fd; }
+  .drop strong { color: var(--ink); }
+  .drop input { display: block; margin: 12px auto 0; font: inherit; max-width: 100%; }
+  .note { font-size: .9rem; color: var(--muted); margin: 10px 0 0; }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: 12px; }
+  .bar span { display: block; height: 100%; width: 0; background: var(--accent); }
+  dl.facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0 0 14px; font-size: .92rem; }
+  dl.facts dt { color: var(--muted); } dl.facts dd { margin: 0; overflow-wrap: anywhere; }
+  .where { display: block; font: 12.5px/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--muted); overflow-wrap: anywhere; margin-top: 2px; }
+  h2 { font-size: 1rem; margin: 20px 0 8px; }
   footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
   footer a, header a { color: var(--accent); }
-  @media (max-width: 640px) { .row { grid-template-columns: 1fr; } th:nth-child(2), td:nth-child(2) { display: none; } }
+  @media (max-width: 640px) { .row { grid-template-columns: 1fr; } #p-qr th:nth-child(2), #p-qr td:nth-child(2) { display: none; } [role="tab"] { padding: 10px 9px; } td.code { display: none; } }
 </style>
 </head>
 <body>
 <main>
   <header>
     <div class="lang" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
-    <h1 data-t="h1">Verificar NIF, ATCUD e código QR da fatura</h1>
-    <p data-t="lead">Cole o texto do código QR de uma fatura portuguesa: lemos os campos de A a S e confirmamos o NIF, o ATCUD, as taxas de IVA e os totais. Tudo corre no seu navegador e nada é enviado.</p>
+    <h1 data-t="h1">Verificar NIF, ATCUD, código QR da fatura e SAF-T</h1>
+    <p data-t="lead">Cole o texto do código QR de uma fatura portuguesa, um ATCUD ou um NIF, ou abra um ficheiro SAF-T (PT): confirmamos campos, NIF, ATCUD, taxas de IVA e totais. Tudo corre no seu navegador e nada é enviado.</p>
   </header>
 
   <noscript><p>Esta página precisa de JavaScript. This page needs JavaScript.</p></noscript>
@@ -59,6 +70,7 @@
     <button role="tab" id="t-qr" aria-controls="p-qr" aria-selected="true" data-t="tab_qr">Código QR</button>
     <button role="tab" id="t-atcud" aria-controls="p-atcud" aria-selected="false" tabindex="-1">ATCUD</button>
     <button role="tab" id="t-nif" aria-controls="p-nif" aria-selected="false" tabindex="-1">NIF / NIPC</button>
+    <button role="tab" id="t-saft" aria-controls="p-saft" aria-selected="false" tabindex="-1">SAF-T</button>
   </div>
 
   <section role="tabpanel" id="p-qr" aria-labelledby="t-qr">
@@ -92,19 +104,30 @@
     <div class="out" id="nif-out" aria-live="polite"></div>
   </section>
 
+  <section role="tabpanel" id="p-saft" aria-labelledby="t-saft" hidden>
+    <p class="hint" data-t="saft_hint">Verificação da estrutura, não é a validação da AT. Lemos o ficheiro SAF-T (PT) 1.04_01 no seu navegador: ordem e formato dos campos segundo o XSD da AT, NIF, ATCUD, Hash, taxas de IVA por região e data, e totais de controlo.</p>
+    <div class="drop" id="saft-drop">
+      <strong data-t="saft_drop">Largue aqui o ficheiro SAF-T (.xml)</strong>
+      <input type="file" id="saft-file" accept=".xml,text/xml,application/xml" aria-label="Ficheiro SAF-T">
+    </div>
+    <p class="note" data-t="saft_note">O ficheiro não é enviado: é lido aqui, sem rede. Um ficheiro de 20 MB demora poucos segundos.</p>
+    <div class="out" id="saft-out" aria-live="polite"></div>
+  </section>
+
   <footer>
     <p data-t="limits">Não confirma que a fatura foi comunicada à AT, que a série existe ou que o NIF pertence a alguém: isso só a AT sabe. Não é aconselhamento fiscal.</p>
-    <p><span data-t="rules">Regras: especificações técnicas do código QR da AT, versão 1.1, e Portaria n.º 195/2020, verificadas a</span> <span id="checked"></span>. <a href="https://github.com/TheW2Collective/pt-fiscal-check" data-t="source">Código no GitHub</a> · MIT · <a href="https://thew2collective.com/">The W2 Collective</a></p>
+    <p><span data-t="rules">Regras: especificações técnicas do código QR da AT, versão 1.1, e Portaria n.º 195/2020, verificadas a</span> <span id="checked"></span>. <span data-t="rules_saft">SAF-T: estrutura de dados 1.04_01 da AT (XSD) e Portaria n.º 302/2016.</span> <a href="https://github.com/TheW2Collective/pt-fiscal-check" data-t="source">Código no GitHub</a> · MIT · <a href="https://thew2collective.com/">The W2 Collective</a></p>
   </footer>
 </main>
 
 <script type="module">
 import * as F from './src/pt-fiscal-check.mjs';
+import { checkSaft, saftSummary, SAFT_CHECKS } from './src/saft-check.mjs';
 
 const EXAMPLE = 'A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40';
 const T = {
-  pt: { h1: 'Verificar NIF, ATCUD e código QR da fatura',
-    lead: 'Cole o texto do código QR de uma fatura portuguesa: lemos os campos de A a S e confirmamos o NIF, o ATCUD, as taxas de IVA e os totais. Tudo corre no seu navegador e nada é enviado.',
+  pt: { h1: 'Verificar NIF, ATCUD, código QR da fatura e SAF-T',
+    lead: 'Cole o texto do código QR de uma fatura portuguesa, um ATCUD ou um NIF, ou abra um ficheiro SAF-T (PT): confirmamos campos, NIF, ATCUD, taxas de IVA e totais. Tudo corre no seu navegador e nada é enviado.',
     tab_qr: 'Código QR', qr_label: 'Texto do código QR', qr_hint: 'Leia o código com a câmara do telemóvel e cole aqui o texto (começa por A:).',
     check: 'Verificar', example: 'Exemplo', atcud_hint: 'Como vem impresso na fatura, por exemplo ATCUD:JJ3K7PQR-154.',
     doc_number: 'Número do documento (opcional)', doc_date: 'Data do documento (opcional)',
@@ -112,9 +135,17 @@ const T = {
     limits: 'Não confirma que a fatura foi comunicada à AT, que a série existe ou que o NIF pertence a alguém: isso só a AT sabe. Não é aconselhamento fiscal.',
     rules: 'Regras: especificações técnicas do código QR da AT, versão 1.1, e Portaria n.º 195/2020, verificadas a', source: 'Código no GitHub',
     cols: ['Código', 'Campo', 'Valor', 'O que quer dizer'], level: { error: 'Erro', warning: 'Aviso', info: 'Nota' },
-    bad_date: 'A data deve ser AAAA-MM-DD ou AAAAMMDD.', written: 'Bem escrito', parts: 'Código da série {c}, documento {n}.' },
-  en: { h1: 'Check a Portuguese NIF, ATCUD and invoice QR code',
-    lead: 'Paste the text of a Portuguese invoice QR code: we read fields A to S and check the NIF, the ATCUD, the VAT rates and the totals. It all runs in your browser and nothing is sent.',
+    bad_date: 'A data deve ser AAAA-MM-DD ou AAAAMMDD.', written: 'Bem escrito', parts: 'Código da série {c}, documento {n}.',
+    saft_hint: 'Verificação da estrutura, não é a validação da AT. Lemos o ficheiro SAF-T (PT) 1.04_01 no seu navegador: ordem e formato dos campos segundo o XSD da AT, NIF, ATCUD, Hash, taxas de IVA por região e data, e totais de controlo.',
+    saft_drop: 'Largue aqui o ficheiro SAF-T (.xml)', saft_note: 'O ficheiro não é enviado: é lido aqui, sem rede. Um ficheiro de 20 MB demora poucos segundos.',
+    rules_saft: 'SAF-T: estrutura de dados 1.04_01 da AT (XSD) e Portaria n.º 302/2016.',
+    reading: 'A ler {f}…', read_in: '{f}: {mb} lidos em {s} s, {n} elementos.', stopped: 'A leitura parou no primeiro erro de XML; corrija-o e verifique de novo.',
+    facts: ['Empresa', 'NIF', 'Período', 'Versão', 'Programa', 'Documentos'], cert0: 'não certificado (0)',
+    by_check: 'Por verificação', found: 'O que encontrámos', shown: 'Mostramos {n} de {t}; as contagens acima incluem todos.', line: 'linha', none: 'Nenhum problema encontrado nas verificações desta ferramenta.',
+    sec: { SalesInvoices: 'faturas', MovementOfGoods: 'guias', WorkingDocuments: 'documentos de conferência', Payments: 'recibos', GeneralLedgerEntries: 'lançamentos' },
+    fail: 'Não foi possível ler o ficheiro: {m}', disclaimer: 'Verificação da estrutura, não é a validação da AT.' },
+  en: { h1: 'Check a Portuguese NIF, ATCUD, invoice QR code and SAF-T file',
+    lead: 'Paste the text of a Portuguese invoice QR code, an ATCUD or a NIF, or open a SAF-T (PT) file: we check the fields, NIFs, ATCUD, VAT rates and totals. It all runs in your browser and nothing is sent.',
     tab_qr: 'QR code', qr_label: 'Text of the QR code', qr_hint: 'Read the code with your phone camera and paste the text here (it starts with A:).',
     check: 'Check', example: 'Example', atcud_hint: 'As printed on the invoice, for example ATCUD:JJ3K7PQR-154.',
     doc_number: 'Document number (optional)', doc_date: 'Document date (optional)',
@@ -122,7 +153,15 @@ const T = {
     limits: 'It cannot confirm that the invoice was reported to the AT, that the series exists or whose NIF it is: only the AT knows. Not tax advice.',
     rules: 'Rules: the AT QR code technical specifications, version 1.1, and Portaria 195/2020, checked on', source: 'Code on GitHub',
     cols: ['Code', 'Field', 'Value', 'What it means'], level: { error: 'Error', warning: 'Warning', info: 'Note' },
-    bad_date: 'The date must be YYYY-MM-DD or YYYYMMDD.', written: 'Correctly written', parts: 'Series code {c}, document {n}.' },
+    bad_date: 'The date must be YYYY-MM-DD or YYYYMMDD.', written: 'Correctly written', parts: 'Series code {c}, document {n}.',
+    saft_hint: 'Structural check, not AT validation. We read your SAF-T (PT) 1.04_01 file in your browser: field order and format against the AT\'s XSD, NIFs, ATCUD, Hash, VAT rates by region and date, and the control totals.',
+    saft_drop: 'Drop the SAF-T file (.xml) here', saft_note: 'The file is not uploaded: it is read here, with no network. A 20 MB file takes a few seconds.',
+    rules_saft: 'SAF-T: the AT\'s 1.04_01 data structure (XSD) and Portaria 302/2016.',
+    reading: 'Reading {f}…', read_in: '{f}: {mb} read in {s} s, {n} elements.', stopped: 'Reading stopped at the first XML error; fix it and check again.',
+    facts: ['Company', 'NIF', 'Period', 'Version', 'Software', 'Documents'], cert0: 'not certified (0)',
+    by_check: 'By check', found: 'What we found', shown: 'Showing {n} of {t}; the counts above include them all.', line: 'line', none: 'No problems found by this tool\'s checks.',
+    sec: { SalesInvoices: 'invoices', MovementOfGoods: 'delivery notes', WorkingDocuments: 'working documents', Payments: 'receipts', GeneralLedgerEntries: 'ledger entries' },
+    fail: 'Could not read the file: {m}', disclaimer: 'Structural check, not AT validation.' },
 };
 let lang = 'pt';
 const $ = (id) => document.getElementById(id);
@@ -185,6 +224,78 @@ function runNif() {
   out.append(el('p', 'summary ' + (r.ok ? 'ok' : 'error'), r.ok ? T[lang].written + ': ' + r[lang] : r[lang]));
 }
 
+// SAF-T: the file is read in a Web Worker (or here if the browser has no module workers). Nothing is sent.
+let saftLast = null;
+const CHECK_TEXT = Object.fromEntries(SAFT_CHECKS.map((c) => [c[0], c]));
+function saftFile(file) {
+  if (!file) return;
+  const out = $('saft-out'); out.replaceChildren();
+  out.append(el('p', 'summary', T[lang].reading.replace('{f}', file.name)));
+  const bar = el('div', 'bar'); const fill = el('span'); bar.append(fill); out.append(bar);
+  const t0 = performance.now();
+  const finish = (result) => { saftLast = { file: { name: file.name, size: file.size }, result, secs: (performance.now() - t0) / 1000 }; saftShow(); };
+  let worker = null;
+  try { worker = new Worker(new URL('./src/saft-worker.mjs', import.meta.url), { type: 'module' }); } catch { worker = null; }
+  if (worker) {
+    worker.onmessage = (e) => {
+      if (e.data.type === 'progress') fill.style.width = Math.min(100, (100 * e.data.done) / e.data.total).toFixed(1) + '%';
+      else { worker.terminate(); if (e.data.type === 'done') finish(e.data.result); else saftFail(e.data.message); }
+    };
+    worker.onerror = (e) => { worker.terminate(); saftFail(e.message || 'worker'); };
+    worker.postMessage({ file });
+  } else {
+    checkSaft(file, { onProgress: (d) => { fill.style.width = ((100 * d) / file.size).toFixed(1) + '%'; } }).then(finish, (e) => saftFail(e.message));
+  }
+}
+function saftFail(m) { const out = $('saft-out'); out.replaceChildren(el('p', 'summary error', T[lang].fail.replace('{m}', m))); }
+
+function saftShow() {
+  if (!saftLast) return;
+  const { file, result: r, secs } = saftLast;
+  const L = T[lang];
+  const out = $('saft-out'); out.replaceChildren();
+  const bad = r.counts.error > 0 || !r.complete;
+  out.append(el('p', 'summary ' + (bad ? 'error' : r.counts.warning ? 'warning' : 'ok'), saftSummary(r, lang)));
+  out.append(el('p', 'note', L.read_in.replace('{f}', file.name).replace('{mb}', file.size >= 1048576 ? (file.size / 1048576).toFixed(1) + ' MB' : Math.max(1, Math.round(file.size / 1024)) + ' KB')
+    .replace('{s}', secs.toFixed(1)).replace('{n}', r.summary.elements.toLocaleString(lang === 'pt' ? 'pt-PT' : 'en-GB')) + ' ' + L.disclaimer));
+  if (!r.complete) out.append(el('p', 'error', L.stopped));
+  const s = r.summary;
+  if (s.version || s.company) {
+    const dl = el('dl', 'facts');
+    const docs = Object.entries(s.sections).map(([k, v]) => `${v.documents} ${L.sec[k] || k}`).join(', ');
+    const rows = [s.company, s.nif, s.startDate && s.endDate ? `${s.startDate} – ${s.endDate}` : null, s.version,
+      s.productId ? s.productId + (s.certificate === '0' ? ' · ' + L.cert0 : s.certificate ? ' · n.º ' + s.certificate : '') : null, docs || null];
+    rows.forEach((v, i) => { if (v) dl.append(el('dt', null, L.facts[i]), el('dd', null, v)); });
+    out.append(dl);
+  }
+  const codes = Object.entries(r.byCode);
+  if (codes.length) {
+    out.append(el('h2', null, L.by_check));
+    const table = el('table'); const tb = el('tbody');
+    const order = { error: 0, warning: 1, info: 2 };
+    codes.sort((a, b) => order[(CHECK_TEXT[a[0]] || [0, 'error'])[1]] - order[(CHECK_TEXT[b[0]] || [0, 'error'])[1]] || b[1] - a[1]);
+    for (const [code, n] of codes) {
+      const c = CHECK_TEXT[code] || [code, 'error', code, code];
+      const tr = el('tr');
+      tr.append(el('td', c[1], L.level[c[1]]), el('td', null, lang === 'pt' ? c[2] : c[3]), el('td', 'v code', code), el('td', null, String(n)));
+      tb.append(tr);
+    }
+    table.append(tb); out.append(table);
+    out.append(el('h2', null, L.found));
+    const ul = el('ul', 'issues');
+    const shown = [...r.findings].sort((a, b) => order[a.level] - order[b.level] || (a.line || 0) - (b.line || 0)).slice(0, 300);
+    for (const f of shown) {
+      const li = el('li', f.level);
+      li.append(el('strong', null, L.level[f.level] + ': '), document.createTextNode(f[lang]));
+      if (f.path || f.line) li.append(el('span', 'where', [f.path, f.line ? `${L.line} ${f.line}` : null].filter(Boolean).join(' · ')));
+      ul.append(li);
+    }
+    out.append(ul);
+    const total = r.counts.error + r.counts.warning + r.counts.info;
+    if (total > shown.length) out.append(el('p', 'note', L.shown.replace('{n}', shown.length).replace('{t}', total)));
+  } else if (r.complete) out.append(el('p', 'ok', L.none));
+}
+
 function setLang(l) {
   lang = l;
   document.documentElement.lang = l === 'pt' ? 'pt-PT' : 'en';
@@ -194,6 +305,7 @@ function setLang(l) {
   const [y, m, d] = F.CHECKED.split('-');
   $('checked').textContent = l === 'pt' ? `${d}/${m}/${y}` : `${+d} ${['January','February','March','April','May','June','July','August','September','October','November','December'][m - 1]} ${y}`;
   for (const [id, fn] of [['qr-out', runQr], ['atcud-out', runAtcud], ['nif-out', runNif]]) if ($(id).childNodes.length) fn();
+  saftShow();
 }
 
 const tabs = [...document.querySelectorAll('[role="tab"]')];
@@ -213,6 +325,13 @@ $('qr-go').addEventListener('click', runQr);
 $('qr-ex').addEventListener('click', () => { $('qr').value = EXAMPLE; runQr(); });
 $('atcud-go').addEventListener('click', runAtcud);
 $('nif-go').addEventListener('click', runNif);
+$('saft-file').addEventListener('change', (e) => saftFile(e.target.files[0]));
+const drop = $('saft-drop');
+drop.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
+drop.addEventListener('dragleave', () => drop.classList.remove('over'));
+drop.addEventListener('drop', (e) => { e.preventDefault(); drop.classList.remove('over'); saftFile(e.dataTransfer.files[0]); });
+window.addEventListener('dragover', (e) => e.preventDefault());
+window.addEventListener('drop', (e) => e.preventDefault());
 for (const [id, fn] of [['atcud', runAtcud], ['atcud-doc', runAtcud], ['atcud-date', runAtcud], ['nif', runNif]]) $(id).addEventListener('keydown', (e) => { if (e.key === 'Enter') fn(); });
 if (navigator.language && !navigator.language.toLowerCase().startsWith('pt')) setLang('en'); else setLang('pt');
 </script>

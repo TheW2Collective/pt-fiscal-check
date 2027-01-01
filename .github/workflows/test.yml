@@ -23,3 +23,11 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: node --test
       - run: python -m unittest discover -s tests -v
+  xsd:
+    # The synthetic SAF-T files against the AT's official XSD (downloaded from the AT) with xmllint.
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y libxml2-utils
+      - run: python3 tests/saft/make_saft.py && git diff --exit-code tests/saft
+      - run: XSD_OPTIONAL=1 sh tests/saft/xsd-check.sh

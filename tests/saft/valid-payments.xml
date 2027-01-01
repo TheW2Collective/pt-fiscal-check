@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AuditFile xmlns="urn:OECD:StandardAuditFile-Tax:PT_1.04_01">
+  <Header>
+    <AuditFileVersion>1.04_01</AuditFileVersion>
+    <CompanyID>Funchal 512345678</CompanyID>
+    <TaxRegistrationNumber>512345678</TaxRegistrationNumber>
+    <TaxAccountingBasis>F</TaxAccountingBasis>
+    <CompanyName>Oficina Exemplo, Lda</CompanyName>
+    <BusinessName>Oficina Exemplo</BusinessName>
+    <CompanyAddress>
+      <StreetName>Rua do Exemplo</StreetName>
+      <AddressDetail>Rua do Exemplo, 1</AddressDetail>
+      <City>Funchal</City>
+      <PostalCode>9000-000</PostalCode>
+      <Region>Madeira</Region>
+      <Country>PT</Country>
+    </CompanyAddress>
+    <FiscalYear>2026</FiscalYear>
+    <StartDate>2026-11-01</StartDate>
+    <EndDate>2026-11-30</EndDate>
+    <CurrencyCode>EUR</CurrencyCode>
+    <DateCreated>2026-12-02</DateCreated>
+    <TaxEntity>Global</TaxEntity>
+    <ProductCompanyTaxID>599999993</ProductCompanyTaxID>
+    <SoftwareCertificateNumber>9999</SoftwareCertificateNumber>
+    <ProductID>FaturaExemplo/Software Exemplo, Lda</ProductID>
+    <ProductVersion>1.0</ProductVersion>
+    <HeaderComment>Ficheiro sintético de teste (pt-fiscal-check)</HeaderComment>
+  </Header>
+  <MasterFiles>
+    <Customer>
+      <CustomerID>C1</CustomerID>
+      <AccountID>Desconhecido</AccountID>
+      <CustomerTaxID>502237490</CustomerTaxID>
+      <CompanyName>Instituto Nacional de Estatística, I.P.</CompanyName>
+      <BillingAddress>
+        <AddressDetail>Av. António José de Almeida</AddressDetail>
+        <City>Lisboa</City>
+        <PostalCode>1000-043</PostalCode>
+        <Country>PT</Country>
+      </BillingAddress>
+      <SelfBillingIndicator>0</SelfBillingIndicator>
+    </Customer>
+    <Customer>
+      <CustomerID>C2</CustomerID>
+      <AccountID>Desconhecido</AccountID>
+      <CustomerTaxID>511217315</CustomerTaxID>
+      <CompanyName>Câmara Municipal do Funchal</CompanyName>
+      <BillingAddress>
+        <AddressDetail>Praça do Município</AddressDetail>
+        <City>Funchal</City>
+        <PostalCode>9004-512</PostalCode>
+        <Country>PT</Country>
+      </BillingAddress>
+      <SelfBillingIndicator>0</SelfBillingIndicator>
+    </Customer>
+    <Customer>
+      <CustomerID>C3</CustomerID>
+      <AccountID>Desconhecido</AccountID>
+      <CustomerTaxID>999999990</CustomerTaxID>
+      <CompanyName>Consumidor final</CompanyName>
+      <BillingAddress>
+        <AddressDetail>Desconhecido</AddressDetail>
+        <City>Desconhecido</City>
+        <PostalCode>Desconhecido</PostalCode>
+        <Country>PT</Country>
+      </BillingAddress>
+      <SelfBillingIndicator>0</SelfBillingIndicator>
+    </Customer>
+    <Customer>
+      <CustomerID>C4</CustomerID>
+      <AccountID>Desconhecido</AccountID>
+      <CustomerTaxID>ESX9999999X</CustomerTaxID>
+      <CompanyName>Cliente Exemplo Madrid, S.L.</CompanyName>
+      <BillingAddress>
+        <AddressDetail>Calle Ejemplo 1</AddressDetail>
+        <City>Madrid</City>
+        <PostalCode>28001</PostalCode>
+        <Country>ES</Country>
+      </BillingAddress>
+      <SelfBillingIndicator>0</SelfBillingIndicator>
+    </Customer>
+    <Product>
+      <ProductType>P</ProductType>
+      <ProductCode>P1</ProductCode>
+      <ProductDescription>Leitor de etiquetas NFC (exemplo)</ProductDescription>
+      <ProductNumberCode>P1</ProductNumberCode>
+    </Product>
+    <Product>
+      <ProductType>S</ProductType>
+      <ProductCode>S1</ProductCode>
+      <ProductDescription>Horas de configuração (exemplo)</ProductDescription>
+      <ProductNumberCode>S1</ProductNumberCode>
+    </Product>
+    <Product>
+      <ProductType>S</ProductType>
+      <ProductCode>S2</ProductCode>
+      <ProductDescription>Alojamento mensal (exemplo)</ProductDescription>
+      <ProductNumberCode>S2</ProductNumberCode>
+    </Product>
+    <TaxTable>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT</TaxCountryRegion>
+        <TaxCode>RED</TaxCode>
+        <Description>Taxa reduzida PT</Description>
+        <TaxPercentage>6</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT</TaxCountryRegion>
+        <TaxCode>INT</TaxCode>
+        <Description>Taxa intermédia PT</Description>
+        <TaxPercentage>13</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT</TaxCountryRegion>
+        <TaxCode>NOR</TaxCode>
+        <Description>Taxa normal PT</Description>
+        <TaxPercentage>23</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-MA</TaxCountryRegion>
+        <TaxCode>RED</TaxCode>
+        <Description>Taxa reduzida PT-MA</Description>
+        <TaxPercentage>4</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-MA</TaxCountryRegion>
+        <TaxCode>INT</TaxCode>
+        <Description>Taxa intermédia PT-MA</Description>
+        <TaxPercentage>12</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-MA</TaxCountryRegion>
+        <TaxCode>NOR</TaxCode>
+        <Description>Taxa normal PT-MA</Description>
+        <TaxPercentage>22</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-AC</TaxCountryRegion>
+        <TaxCode>RED</TaxCode>
+        <Description>Taxa reduzida PT-AC</Description>
+        <TaxPercentage>4</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-AC</TaxCountryRegion>
+        <TaxCode>INT</TaxCode>
+        <Description>Taxa intermédia PT-AC</Description>
+        <TaxPercentage>9</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT-AC</TaxCountryRegion>
+        <TaxCode>NOR</TaxCode>
+        <Description>Taxa normal PT-AC</Description>
+        <TaxPercentage>16</TaxPercentage>
+      </TaxTableEntry>
+      <TaxTableEntry>
+        <TaxType>IVA</TaxType>
+        <TaxCountryRegion>PT</TaxCountryRegion>
+        <TaxCode>ISE</TaxCode>
+        <Description>Isento</Description>
+        <TaxPercentage>0</TaxPercentage>
+      </TaxTableEntry>
+    </TaxTable>
+  </MasterFiles>
+  <SourceDocuments>
+    <Payments>
+      <NumberOfEntries>2</NumberOfEntries>
+      <TotalDebit>0.00</TotalDebit>
+      <TotalCredit>358.60</TotalCredit>
+      <Payment>
+        <PaymentRefNo>RG R/1</PaymentRefNo>
+        <ATCUD>SWXZ2BC6-1</ATCUD>
+        <Period>11</Period>
+        <TransactionDate>2026-11-24</TransactionDate>
+        <PaymentType>RG</PaymentType>
+        <DocumentStatus>
+          <PaymentStatus>N</PaymentStatus>
+          <PaymentStatusDate>2026-11-24T10:00:00</PaymentStatusDate>
+          <SourceID>operador1</SourceID>
+          <SourcePayment>P</SourcePayment>
+        </DocumentStatus>
+        <PaymentMethod>
+          <PaymentMechanism>TB</PaymentMechanism>
+          <PaymentAmount>258.60</PaymentAmount>
+          <PaymentDate>2026-11-24</PaymentDate>
+        </PaymentMethod>
+        <SourceID>operador1</SourceID>
+        <SystemEntryDate>2026-11-24T11:00:00</SystemEntryDate>
+        <CustomerID>C1</CustomerID>
+        <Line>
+          <LineNumber>1</LineNumber>
+          <SourceDocumentID>
+            <OriginatingON>FT A/1</OriginatingON>
+            <InvoiceDate>2026-11-03</InvoiceDate>
+          </SourceDocumentID>
+          <CreditAmount>258.60</CreditAmount>
+        </Line>
+        <DocumentTotals>
+          <TaxPayable>0.00</TaxPayable>
+          <NetTotal>258.60</NetTotal>
+          <GrossTotal>258.60</GrossTotal>
+        </DocumentTotals>
+      </Payment>
+      <Payment>
+        <PaymentRefNo>RC S/1</PaymentRefNo>
+        <ATCUD>TBCF3DG7-1</ATCUD>
+        <Period>11</Period>
+        <TransactionDate>2026-11-27</TransactionDate>
+        <PaymentType>RC</PaymentType>
+        <DocumentStatus>
+          <PaymentStatus>N</PaymentStatus>
+          <PaymentStatusDate>2026-11-27T10:00:00</PaymentStatusDate>
+          <SourceID>operador1</SourceID>
+          <SourcePayment>P</SourcePayment>
+        </DocumentStatus>
+        <PaymentMethod>
+          <PaymentMechanism>TB</PaymentMechanism>
+          <PaymentAmount>123.00</PaymentAmount>
+          <PaymentDate>2026-11-27</PaymentDate>
+        </PaymentMethod>
+        <SourceID>operador1</SourceID>
+        <SystemEntryDate>2026-11-27T11:00:00</SystemEntryDate>
+        <CustomerID>C2</CustomerID>
+        <Line>
+          <LineNumber>1</LineNumber>
+          <SourceDocumentID>
+            <OriginatingON>FT A/2</OriginatingON>
+            <InvoiceDate>2026-11-10</InvoiceDate>
+          </SourceDocumentID>
+          <CreditAmount>100.00</CreditAmount>
+          <Tax>
+            <TaxType>IVA</TaxType>
+            <TaxCountryRegion>PT</TaxCountryRegion>
+            <TaxCode>NOR</TaxCode>
+            <TaxPercentage>23</TaxPercentage>
+          </Tax>
+        </Line>
+        <DocumentTotals>
+          <TaxPayable>23.00</TaxPayable>
+          <NetTotal>100.00</NetTotal>
+          <GrossTotal>123.00</GrossTotal>
+        </DocumentTotals>
+      </Payment>
+    </Payments>
+  </SourceDocuments>
+</AuditFile>

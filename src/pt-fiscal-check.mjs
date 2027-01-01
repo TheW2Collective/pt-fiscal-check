@@ -6,7 +6,7 @@
  * Sources: see the header of pt_fiscal_check.py and README.md.
  */
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.1.0';
 export const CHECKED = '2027-01-01';
 
 // ---------------------------------------------------------------------------------------------------------------
