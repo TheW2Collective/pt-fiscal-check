@@ -1,0 +1,28 @@
+{
+  "name": "pt-fiscal-check",
+  "version": "1.0.0",
+  "description": "Portuguese invoice checks with no dependencies: NIF/NIPC check digit and type, ATCUD, and the AT invoice QR code field by field (A to S), with messages in pt-PT and English. Same engine in Python.",
+  "type": "module",
+  "main": "src/pt-fiscal-check.mjs",
+  "exports": {
+    ".": "./src/pt-fiscal-check.mjs"
+  },
+  "files": ["src/", "pt_fiscal_check.py", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["portugal", "nif", "nipc", "atcud", "qr-code", "fatura", "invoice", "saf-t", "iva", "vat", "validator", "zero-dependency"],
+  "author": "The W2 Collective (https://thew2collective.com/)",
+  "license": "MIT",
+  "homepage": "https://thew2collective.github.io/pt-fiscal-check/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheW2Collective/pt-fiscal-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TheW2Collective/pt-fiscal-check/issues"
+  }
+}

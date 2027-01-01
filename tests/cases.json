@@ -1,0 +1,1193 @@
+{
+ "atcud": [
+  {
+   "code": "JJ3K7PQR",
+   "codes": [],
+   "doc_date": "2026-03-14",
+   "doc_number": "FS M2026/154",
+   "infos": [],
+   "name": "A1 well formed, matches the document",
+   "number": "154",
+   "ok": true,
+   "value": "JJ3K7PQR-154"
+  },
+  {
+   "code": "JJ3K7PQR",
+   "codes": [],
+   "doc_date": "2026-03-14",
+   "doc_number": "154",
+   "infos": [],
+   "name": "A2 as printed, with \"ATCUD:\"",
+   "number": "154",
+   "ok": true,
+   "value": "ATCUD:JJ3K7PQR-154"
+  },
+  {
+   "code": "JJ3K7PQR",
+   "codes": [
+    [
+     "error",
+     "atcud-seq"
+    ]
+   ],
+   "doc_date": "2026-03-14",
+   "doc_number": "154",
+   "infos": [],
+   "name": "A3 number is not the document number",
+   "number": "155",
+   "ok": false,
+   "value": "JJ3K7PQR-155"
+  },
+  {
+   "code": "JJ3K7PQR",
+   "codes": [
+    [
+     "warning",
+     "atcud-seq"
+    ]
+   ],
+   "doc_date": "2026-03-14",
+   "doc_number": "154",
+   "infos": [],
+   "name": "A4 leading zero only -> warning",
+   "number": "0154",
+   "ok": true,
+   "value": "JJ3K7PQR-0154"
+  },
+  {
+   "code": null,
+   "codes": [],
+   "doc_date": "2022-06-10",
+   "doc_number": null,
+   "infos": [
+    "atcud-zero-ok"
+   ],
+   "name": "A5 \"0\" in 2022 -> accepted",
+   "number": null,
+   "ok": true,
+   "value": "0"
+  },
+  {
+   "code": null,
+   "codes": [
+    [
+     "error",
+     "atcud-zero"
+    ]
+   ],
+   "doc_date": "20270101",
+   "doc_number": null,
+   "infos": [],
+   "name": "A6 \"0\" in 2027 -> error",
+   "number": null,
+   "ok": false,
+   "value": "0"
+  },
+  {
+   "code": "ABC",
+   "codes": [
+    [
+     "error",
+     "atcud-short"
+    ]
+   ],
+   "doc_date": "2026-03-14",
+   "doc_number": null,
+   "infos": [],
+   "name": "A7 validation code of 3 characters",
+   "number": "154",
+   "ok": false,
+   "value": "ABC-154"
+  },
+  {
+   "code": null,
+   "codes": [
+    [
+     "error",
+     "atcud-format"
+    ]
+   ],
+   "doc_date": "2026-03-14",
+   "doc_number": null,
+   "infos": [],
+   "name": "A8 no hyphen",
+   "number": null,
+   "ok": false,
+   "value": "JJ3K7PQR154"
+  },
+  {
+   "code": null,
+   "codes": [
+    [
+     "error",
+     "empty"
+    ]
+   ],
+   "doc_date": "2026-03-14",
+   "doc_number": null,
+   "infos": [],
+   "name": "A9 empty",
+   "number": null,
+   "ok": false,
+   "value": "  "
+  },
+  {
+   "code": "JJ3K7PQR",
+   "codes": [
+    [
+     "error",
+     "docno"
+    ]
+   ],
+   "doc_date": "2026-03-14",
+   "doc_number": "FT-A-154",
+   "infos": [],
+   "name": "A10 document number in the wrong shape",
+   "number": "154",
+   "ok": false,
+   "value": "JJ3K7PQR-154"
+  },
+  {
+   "code": "CSDF7T5H",
+   "codes": [],
+   "doc_date": "2019-12-31",
+   "doc_number": "FT AB2019/0035",
+   "infos": [],
+   "name": "A11 AT spec example 1",
+   "number": "0035",
+   "ok": true,
+   "value": "CSDF7T5H-0035"
+  }
+ ],
+ "checklist": [
+  {
+   "articles": [
+    "CIVA art. 36.º n.º 5 a)"
+   ],
+   "context": {
+    "buyer_business": true
+   },
+   "kind": "invoice",
+   "missing": [
+    "buyer_nif"
+   ],
+   "name": "C1 B2B invoice without the buyer NIF -> art. 36.º n.º 5 a)",
+   "required_has": [],
+   "required_lacks": [],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "buyer_name",
+    "goods",
+    "net_price",
+    "vat_rates",
+    "atcud",
+    "qr"
+   ]
+  },
+  {
+   "articles": null,
+   "context": {
+    "no_vat": true
+   },
+   "kind": "invoice",
+   "missing": [
+    "exempt_reason"
+   ],
+   "name": "C2 consumer invoice with no VAT, no reason given -> art. 36.º n.º 5 e) only",
+   "required_has": [],
+   "required_lacks": [
+    "vat_rates"
+   ],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "goods",
+    "net_price",
+    "atcud",
+    "qr"
+   ]
+  },
+  {
+   "articles": null,
+   "context": {
+    "buyer_business": true,
+    "reverse_charge": true
+   },
+   "kind": "invoice",
+   "missing": [
+    "reverse_charge"
+   ],
+   "name": "C3 reverse charge needs \"IVA - autoliquidação\"",
+   "required_has": [],
+   "required_lacks": [],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "buyer_name",
+    "buyer_nif",
+    "goods",
+    "net_price",
+    "vat_rates",
+    "atcud",
+    "qr"
+   ]
+  },
+  {
+   "articles": null,
+   "context": {},
+   "kind": "simplified",
+   "missing": [],
+   "name": "C4 simplified invoice to a consumer, complete",
+   "required_has": [],
+   "required_lacks": [
+    "buyer_name"
+   ],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "goods",
+    "net_price",
+    "vat_rates",
+    "atcud",
+    "qr"
+   ]
+  },
+  {
+   "articles": [
+    "CIVA art. 40.º n.º 3"
+   ],
+   "context": {
+    "buyer_asked_nif": true
+   },
+   "kind": "simplified",
+   "missing": [
+    "buyer_nif_asked"
+   ],
+   "name": "C5 consumer asked for the NIF -> art. 40.º n.º 3",
+   "required_has": [],
+   "required_lacks": [],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "goods",
+    "net_price",
+    "vat_rates",
+    "atcud",
+    "qr"
+   ]
+  },
+  {
+   "articles": null,
+   "context": {},
+   "kind": "correction",
+   "missing": [
+    "invoice_ref"
+   ],
+   "name": "C6 credit note without the invoice reference -> art. 36.º n.º 6",
+   "required_has": [],
+   "required_lacks": [],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "buyer_name",
+    "buyer_nif",
+    "changes",
+    "atcud",
+    "qr"
+   ]
+  },
+  {
+   "articles": null,
+   "context": {
+    "certified_software": false
+   },
+   "kind": "invoice",
+   "missing": [
+    "atcud"
+   ],
+   "name": "C7 pre-printed invoice book: ATCUD still required, QR not",
+   "required_has": [],
+   "required_lacks": [
+    "qr"
+   ],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "goods",
+    "net_price",
+    "vat_rates"
+   ]
+  },
+  {
+   "articles": null,
+   "context": {
+    "buyer_business": true,
+    "several_rates": true,
+    "supply_date_differs": true
+   },
+   "kind": "invoice",
+   "missing": [
+    "per_rate"
+   ],
+   "name": "C8 two VAT rates: split per rate required",
+   "required_has": [],
+   "required_lacks": [],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "buyer_name",
+    "buyer_nif",
+    "goods",
+    "net_price",
+    "vat_rates",
+    "atcud",
+    "qr",
+    "supply_date"
+   ]
+  },
+  {
+   "articles": null,
+   "context": {},
+   "kind": "correction",
+   "missing": [],
+   "name": "R4 credit note to a consumer is complete without buyer details",
+   "required_has": [],
+   "required_lacks": [
+    "buyer_nif"
+   ],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "invoice_ref",
+    "changes",
+    "atcud",
+    "qr"
+   ]
+  },
+  {
+   "articles": null,
+   "context": {
+    "buyer_business": true
+   },
+   "kind": "correction",
+   "missing": [
+    "buyer_name",
+    "buyer_nif"
+   ],
+   "name": "R5 credit note to a company needs the buyer name and NIF",
+   "required_has": [],
+   "required_lacks": [],
+   "ticks": [
+    "date",
+    "number",
+    "seller_name",
+    "seller_nif",
+    "invoice_ref",
+    "changes",
+    "atcud",
+    "qr"
+   ]
+  }
+ ],
+ "describe": [
+  {
+   "code": "ok",
+   "en": "Company or other entity (NIPC)",
+   "expected": null,
+   "name": "VAT form with spaces",
+   "ok": true,
+   "value": "PT 600 084 779",
+   "vat_form": true
+  },
+  {
+   "code": "ok",
+   "en": "Company or other entity (NIPC)",
+   "expected": null,
+   "name": "dots and hyphens",
+   "ok": true,
+   "value": "600.084-779",
+   "vat_form": false
+  },
+  {
+   "code": "nif-check",
+   "en": "Has an error: the last digit should be 9.",
+   "expected": 9,
+   "name": "wrong last digit names the right one",
+   "ok": false,
+   "value": "600084778",
+   "vat_form": false
+  }
+ ],
+ "named": [
+  {
+   "expect": {
+    "A": "Individual",
+    "D": "Invoice",
+    "K1": "Madeira"
+   },
+   "name": "AT ex.1 named fields: K1 reads \"Madeira\", D reads \"Invoice\"",
+   "text": "A:123456789*B:999999990*C:PT*D:FT*E:N*F:20191231*G:FT AB2019/0035*H:CSDF7T5H-0035*I1:PT*I2:12000.00*I3:15000.00*I4:900.00*I5:50000.00*I6:6500.00*I7:80000.00*I8:18400.00*J1:PT-AC*J2:10000.00*J3:25000.56*J4:1000.02*J5:75000.00*J6:6750.00*J7:100000.00*J8:18000.00*K1:PT-MA*K2:5000.00*K3:12500.00*K4:625.00*K5:25000.00*K6:3000.00*K7:40000.00*K8:8800.00*L:100.00*M:25.00*N:64000.02*O:513600.58*P:100.00*Q:kLp0*R:9999*S:TB;PT00000000000000000000000;513500.58",
+   "today": "2026-12-24"
+  }
+ ],
+ "nif": [
+  {
+   "code": "ok",
+   "kind": "person",
+   "name": "123456789 (AT spec example) valid, individual",
+   "ok": true,
+   "value": "123456789"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "500000000 (AT spec example) valid, company",
+   "ok": true,
+   "value": "500000000"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "512345678 (made up) valid",
+   "ok": true,
+   "value": "512345678"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "599999993 (made up) valid",
+   "ok": true,
+   "value": "599999993"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "999999990 (final consumer) valid",
+   "ok": true,
+   "value": "999999990"
+  },
+  {
+   "code": "ok",
+   "kind": "nonresident",
+   "name": "451234561 (made up) non-resident",
+   "ok": true,
+   "value": "451234561"
+  },
+  {
+   "code": "ok",
+   "kind": "entity-at",
+   "name": "700000003 (made up) entity given by the AT",
+   "ok": true,
+   "value": "700000003"
+  },
+  {
+   "code": "nif-check",
+   "kind": "company",
+   "name": "512345679 wrong check digit",
+   "ok": false,
+   "value": "512345679"
+  },
+  {
+   "code": "nif-first",
+   "kind": null,
+   "name": "012345678 starts with 0",
+   "ok": false,
+   "value": "012345678"
+  },
+  {
+   "code": "nif-format",
+   "kind": null,
+   "name": "12345678 only 8 digits",
+   "ok": false,
+   "value": "12345678"
+  },
+  {
+   "code": "nif-format",
+   "kind": null,
+   "name": "1234567890 ten digits",
+   "ok": false,
+   "value": "1234567890"
+  },
+  {
+   "code": "nif-format",
+   "kind": null,
+   "name": "12345678A letter",
+   "ok": false,
+   "value": "12345678A"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "600084779 Autoridade Tributária e Aduaneira",
+   "ok": true,
+   "value": "600084779"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "600054128 Assembleia da República",
+   "ok": true,
+   "value": "600054128"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "502237490 Instituto Nacional de Estatística",
+   "ok": true,
+   "value": "502237490"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "500792771 Banco de Portugal",
+   "ok": true,
+   "value": "500792771"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "511217315 Câmara Municipal do Funchal",
+   "ok": true,
+   "value": "511217315"
+  },
+  {
+   "code": "ok",
+   "kind": "company",
+   "name": "671001230 Tribunal Administrativo e Fiscal do Funchal",
+   "ok": true,
+   "value": "671001230"
+  },
+  {
+   "code": "nif-check",
+   "kind": "company",
+   "name": "600084778 AT number with the last digit changed",
+   "ok": false,
+   "value": "600084778"
+  }
+ ],
+ "qr": [
+  {
+   "codes": [],
+   "infos": [
+    "pre-qr"
+   ],
+   "name": "AT ex.1 invoice, 3 regions",
+   "ok": true,
+   "text": "A:123456789*B:999999990*C:PT*D:FT*E:N*F:20191231*G:FT AB2019/0035*H:CSDF7T5H-0035*I1:PT*I2:12000.00*I3:15000.00*I4:900.00*I5:50000.00*I6:6500.00*I7:80000.00*I8:18400.00*J1:PT-AC*J2:10000.00*J3:25000.56*J4:1000.02*J5:75000.00*J6:6750.00*J7:100000.00*J8:18000.00*K1:PT-MA*K2:5000.00*K3:12500.00*K4:625.00*K5:25000.00*K6:3000.00*K7:40000.00*K8:8800.00*L:100.00*M:25.00*N:64000.02*O:513600.58*P:100.00*Q:kLp0*R:9999*S:TB;PT00000000000000000000000;513500.58",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [
+    "pre-qr"
+   ],
+   "name": "AT ex.2 simplified invoice",
+   "ok": true,
+   "text": "A:123456789*B:999999990*C:PT*D:FS*E:N*F:20190812*G:FS CDVF/12345*H:CDF7T5HD-12345*I1:PT*I7:0.65*I8:0.15*N:0.15*O:0.80*Q:YhGV*R:9999*S:NU;0.80",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [
+    "pre-qr"
+   ],
+   "name": "AT ex.3 pro forma",
+   "ok": true,
+   "text": "A:500000000*B:123456789*C:PT*D:PF*E:N*F:20190123*G:PF G2019CB/145789*H:HB6FT7RV-145789*I1:PT*I2:12345.34*I3:12532.65*I4:751.96*I5:52789.00*I6:6862.57*I7:32425.69*I8:7457.91*N:15072.44*O:125165.12*Q:r/fY*R:9999",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [
+    "pre-qr"
+   ],
+   "name": "AT ex.4 transport document",
+   "ok": true,
+   "text": "A:500000000*B:123456789*C:PT*D:GT*E:N*F:20190720*G:GT G234CB/50987*H:GTVX4Y8B-50987*I1:0*N:0.00*O:0.00*Q:5uIg*R:9999",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [
+    "pre-qr"
+   ],
+   "name": "AT ex.5 French VAT",
+   "ok": true,
+   "text": "A:123456789*B:4443332215*C:FR*D:FT*E:N*F:20190526*G:ABC BNH/4561*H:DK5ZJ2HN-4561*I1:FR*I7:100.00*I8:20.00*N:20.00*O:120.00*Q:YJRE*R:9999",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [
+    "pre-qr"
+   ],
+   "name": "AT ex.6 tax-only debit note, Madeira",
+   "ok": true,
+   "text": "A:123456789*B:500000000*C:PT*D:ND*E:N*F:20190216*G:M1F KLG/6145*H:RQD8L6DG-6145*I1:PT-MA*I6:26.50*N:26.50*O:26.50*Q:h1rB*R:9999",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [
+    "pre-qr"
+   ],
+   "name": "AT ex.7 margin scheme, Azores",
+   "ok": true,
+   "text": "A:500000000*B:123456789*C:PT*D:FT*E:N*F:20191124*G:NF 19A/789145*H:JL9DS4TT-789145*I1:PT-AC*I7:50.00*I8:9.00*L:1000.00*N:9.00*O:1059.00*Q:d8/K*R:9999",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "spaces"
+    ]
+   ],
+   "infos": [],
+   "name": "AT ex.4 as printed (spaces after colons) -> warnings only",
+   "ok": true,
+   "text": "A: 500000000*B: 123456789*C: PT*D: GT*E: N*F: 20190720*G: GT G234CB/50987*H: GTVX4Y8B-50987*I1: 0*N: 0.00*O: 0.00*Q: 5uIg*R: 9999",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [],
+   "name": "M1 Madeira cafe, 4 % and 22 %, all correct",
+   "ok": true,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "rate"
+    ]
+   ],
+   "infos": [],
+   "name": "M2 mainland 23 % on a Madeira invoice -> rate warning",
+   "ok": true,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.30*N:2.50*O:17.50*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "n-sum"
+    ]
+   ],
+   "infos": [],
+   "name": "M3 total taxes do not add up -> N error",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.50*O:17.50*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "o-sum"
+    ]
+   ],
+   "infos": [],
+   "name": "M4 total one cent off -> warning",
+   "ok": true,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.41*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "o-sum"
+    ]
+   ],
+   "infos": [],
+   "name": "M5 total one euro off -> error",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:18.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "atcud-seq"
+    ]
+   ],
+   "infos": [],
+   "name": "M6 ATCUD number is not the document number",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-155*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "atcud-zero"
+    ]
+   ],
+   "infos": [],
+   "name": "M7a ATCUD \"0\" in 2026 -> error",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:0*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [
+    "atcud-zero-ok"
+   ],
+   "name": "M7b ATCUD \"0\" in 2022 -> accepted",
+   "ok": true,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20220610*G:FS M2022/154*H:0*I1:PT-MA*I3:5.00*I4:0.25*I7:10.00*I8:2.20*N:2.45*O:17.45*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "atcud-label"
+    ]
+   ],
+   "infos": [],
+   "name": "M8a \"ATCUD:\" inside H",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:ATCUD:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "atcud-short"
+    ]
+   ],
+   "infos": [],
+   "name": "M8b validation code too short",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:ABC-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "nif-check"
+    ]
+   ],
+   "infos": [],
+   "name": "M9 issuer NIF fails the check digit",
+   "ok": false,
+   "text": "A:512345679*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "nif-check"
+    ]
+   ],
+   "infos": [],
+   "name": "M10 buyer NIF fails",
+   "ok": false,
+   "text": "A:512345678*B:599999994*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "prefix"
+    ]
+   ],
+   "infos": [],
+   "name": "M11 foreign buyer number with country prefix",
+   "ok": true,
+   "text": "A:512345678*B:ESB12345678*C:ES*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "missing"
+    ]
+   ],
+   "infos": [],
+   "name": "M12 required field Q missing",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "money"
+    ],
+    [
+     "error",
+     "o-sum"
+    ]
+   ],
+   "infos": [],
+   "name": "M13 comma as decimal separator",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10,00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "region"
+    ]
+   ],
+   "infos": [],
+   "name": "M14 wrong region code",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MD*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "order"
+    ]
+   ],
+   "infos": [],
+   "name": "M15 fields out of order",
+   "ok": false,
+   "text": "B:999999990*A:512345678*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "unknown"
+    ]
+   ],
+   "infos": [],
+   "name": "M16 unknown code",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40*T:1",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "duplicate"
+    ]
+   ],
+   "infos": [],
+   "name": "M17 duplicate field",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "status"
+    ]
+   ],
+   "infos": [],
+   "name": "M18 status T on an invoice",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:T*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [],
+   "name": "M19 line breaks in the paste are ignored",
+   "ok": true,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:\n20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3\r\n:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [],
+   "name": "M20a Madeira 5 % before 1 Oct 2024",
+   "ok": true,
+   "text": "A:599999993*B:500000000*C:PT*D:FT*E:N*F:20240915*G:FT A2024/88*H:KQ2W8ZX4-88*I1:PT-MA*I3:100.00*I4:5.00*N:5.00*O:105.00*Q:Zz9+*R:321",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "rate"
+    ]
+   ],
+   "infos": [],
+   "name": "M20b Madeira 5 % after 1 Oct 2024 -> warning",
+   "ok": true,
+   "text": "A:599999993*B:500000000*C:PT*D:FT*E:N*F:20241015*G:FT A2024/88*H:KQ2W8ZX4-88*I1:PT-MA*I3:100.00*I4:5.00*N:5.00*O:105.00*Q:Zz9+*R:321",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "fs-limit"
+    ]
+   ],
+   "infos": [],
+   "name": "M21 simplified invoice over 1000 €",
+   "ok": true,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I7:1000.00*I8:220.00*N:220.00*O:1220.00*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [
+    "fs-retail"
+   ],
+   "name": "M22 simplified invoice 305 € -> info only",
+   "ok": true,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I7:250.00*I8:55.00*N:55.00*O:305.00*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [],
+   "infos": [],
+   "name": "M23 stamp duty and withholding",
+   "ok": true,
+   "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:50.00*Q:Qw/e*R:1234",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "withholding"
+    ]
+   ],
+   "infos": [],
+   "name": "M24 withholding larger than the total",
+   "ok": true,
+   "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:300.00*Q:Qw/e*R:1234",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "base-missing"
+    ]
+   ],
+   "infos": [],
+   "name": "M25 VAT with no base on an invoice",
+   "ok": true,
+   "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I8:44.00*M:8.00*N:52.00*O:52.00*P:50.00*Q:Qw/e*R:1234",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "region-zero"
+    ]
+   ],
+   "infos": [],
+   "name": "M26 I1:0 with amounts",
+   "ok": false,
+   "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:0*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:50.00*Q:Qw/e*R:1234",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "future"
+    ]
+   ],
+   "infos": [],
+   "name": "M27 future date",
+   "ok": true,
+   "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261225*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:50.00*Q:Qw/e*R:1234",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "docno"
+    ]
+   ],
+   "infos": [],
+   "name": "M28 bad document number",
+   "ok": false,
+   "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT-A2026-7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:50.00*Q:Qw/e*R:1234",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "region-dup"
+    ]
+   ],
+   "infos": [],
+   "name": "M29 same region twice",
+   "ok": false,
+   "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*J1:PT-MA*J7:10.00*J8:2.20*M:8.00*N:54.20*O:264.20*P:50.00*Q:Qw/e*R:1234",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "empty"
+    ]
+   ],
+   "infos": [],
+   "name": "M30 empty paste",
+   "ok": false,
+   "text": "   ",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "money"
+    ]
+   ],
+   "infos": [],
+   "name": "M31 thousands separator",
+   "ok": false,
+   "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:1,252.00*P:50.00*Q:Qw/e*R:1234",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "n-sum"
+    ]
+   ],
+   "infos": [],
+   "name": "R1 total taxes one cent off -> warning",
+   "ok": true,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.41*O:17.41*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "nif-format"
+    ]
+   ],
+   "infos": [],
+   "name": "R2a fullwidth digits in the NIF",
+   "ok": false,
+   "text": "A:５１２３４５６７８*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "error",
+     "date"
+    ]
+   ],
+   "infos": [],
+   "name": "R2b Arabic-Indic digits in the date",
+   "ok": false,
+   "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:٢٠٢٦٠٣١٤*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  },
+  {
+   "codes": [
+    [
+     "warning",
+     "fs-business"
+    ]
+   ],
+   "infos": [],
+   "name": "R3 simplified invoice 305 € to a company",
+   "ok": true,
+   "text": "A:512345678*B:500000000*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I7:250.00*I8:55.00*N:55.00*O:305.00*Q:aB3x*R:1234*S:NU;17.40",
+   "today": "2026-12-24"
+  }
+ ],
+ "simplified": [
+  {
+   "allowed": true,
+   "art53_exempt": false,
+   "name": "S1 retail sale to a consumer, 150 € -> allowed",
+   "retail_to_consumer": true,
+   "total": 150
+  },
+  {
+   "allowed": false,
+   "art53_exempt": false,
+   "name": "S2 service of 150 € -> not allowed",
+   "retail_to_consumer": false,
+   "total": 150
+  },
+  {
+   "allowed": true,
+   "art53_exempt": true,
+   "name": "S3 art. 53 exempt seller, 5000 € -> allowed",
+   "retail_to_consumer": false,
+   "total": 5000
+  },
+  {
+   "allowed": true,
+   "art53_exempt": false,
+   "name": "S4 exactly 100 € -> allowed",
+   "retail_to_consumer": false,
+   "total": 100
+  },
+  {
+   "allowed": false,
+   "art53_exempt": false,
+   "name": "S5 retail sale of 1000.01 € -> not allowed",
+   "retail_to_consumer": true,
+   "total": "1000.01"
+  }
+ ],
+ "totals": [
+  {
+   "name": "AT ex.1 totals: VAT 63975.02, N expected 64000.02, O expected 513600.58",
+   "text": "A:123456789*B:999999990*C:PT*D:FT*E:N*F:20191231*G:FT AB2019/0035*H:CSDF7T5H-0035*I1:PT*I2:12000.00*I3:15000.00*I4:900.00*I5:50000.00*I6:6500.00*I7:80000.00*I8:18400.00*J1:PT-AC*J2:10000.00*J3:25000.56*J4:1000.02*J5:75000.00*J6:6750.00*J7:100000.00*J8:18000.00*K1:PT-MA*K2:5000.00*K3:12500.00*K4:625.00*K5:25000.00*K6:3000.00*K7:40000.00*K8:8800.00*L:100.00*M:25.00*N:64000.02*O:513600.58*P:100.00*Q:kLp0*R:9999*S:TB;PT00000000000000000000000;513500.58",
+   "today": "2026-12-24",
+   "totals": {
+    "n_expected": "64000.02",
+    "o_expected": "513600.58",
+    "vat": "63975.02"
+   }
+  }
+ ]
+}

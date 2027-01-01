@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pt-fiscal-check: verificar NIF, ATCUD e código QR da fatura</title>
+<meta name="description" content="Cole o texto do código QR de uma fatura portuguesa, um ATCUD ou um NIF: a verificação corre no seu navegador e nada é enviado. Código aberto, licença MIT.">
+<link rel="canonical" href="https://thew2collective.github.io/pt-fiscal-check/">
+<style>
+  :root { --ink: #1d1d1f; --muted: #5b5b63; --line: #e3e3e8; --bg: #ffffff; --soft: #f6f6f8; --ok: #1f7a3d; --warn: #8a5a00; --err: #b3261e; --accent: #1f4fd1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 880px; margin: 0 auto; padding: 40px 20px 64px; }
+  header p { color: var(--muted); margin: 6px 0 0; max-width: 60ch; }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; letter-spacing: -0.01em; }
+  .lang { float: right; font-size: .9rem; }
+  .lang button { background: none; border: 0; padding: 4px 6px; color: var(--muted); cursor: pointer; font: inherit; }
+  .lang button[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
+  [role="tablist"] { display: flex; gap: 4px; margin: 28px 0 0; border-bottom: 1px solid var(--line); }
+  [role="tab"] { background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px 14px; font: inherit; color: var(--muted); cursor: pointer; }
+  [role="tab"][aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+  section[role="tabpanel"] { padding: 20px 0 0; }
+  label { display: block; font-weight: 600; margin: 0 0 6px; }
+  .hint { color: var(--muted); font-size: .9rem; margin: 0 0 8px; }
+  textarea, input[type="text"] { width: 100%; font: 14px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--soft); color: var(--ink); }
+  textarea { min-height: 96px; resize: vertical; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+  .actions { display: flex; gap: 8px; margin-top: 12px; }
+  .actions button { font: inherit; padding: 8px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); cursor: pointer; }
+  .actions button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .out { margin-top: 20px; }
+  .summary { font-weight: 600; margin: 0 0 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  td.v { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; overflow-wrap: anywhere; }
+  ul.issues { list-style: none; padding: 0; margin: 14px 0 0; }
+  ul.issues li { padding: 6px 0 6px 12px; border-left: 3px solid var(--line); margin-bottom: 6px; }
+  .error { color: var(--err); } li.error { border-left-color: var(--err); }
+  .warning { color: var(--warn); } li.warning { border-left-color: var(--warn); }
+  .info { color: var(--muted); }
+  .ok { color: var(--ok); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  footer a, header a { color: var(--accent); }
+  @media (max-width: 640px) { .row { grid-template-columns: 1fr; } th:nth-child(2), td:nth-child(2) { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="lang" aria-label="Idioma / Language"><button type="button" data-lang="pt" aria-pressed="true">PT</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+    <h1 data-t="h1">Verificar NIF, ATCUD e código QR da fatura</h1>
+    <p data-t="lead">Cole o texto do código QR de uma fatura portuguesa: lemos os campos de A a S e confirmamos o NIF, o ATCUD, as taxas de IVA e os totais. Tudo corre no seu navegador e nada é enviado.</p>
+  </header>
+
+  <noscript><p>Esta página precisa de JavaScript. This page needs JavaScript.</p></noscript>
+
+  <div role="tablist">
+    <button role="tab" id="t-qr" aria-controls="p-qr" aria-selected="true" data-t="tab_qr">Código QR</button>
+    <button role="tab" id="t-atcud" aria-controls="p-atcud" aria-selected="false" tabindex="-1">ATCUD</button>
+    <button role="tab" id="t-nif" aria-controls="p-nif" aria-selected="false" tabindex="-1">NIF / NIPC</button>
+  </div>
+
+  <section role="tabpanel" id="p-qr" aria-labelledby="t-qr">
+    <label for="qr" data-t="qr_label">Texto do código QR</label>
+    <p class="hint" data-t="qr_hint">Leia o código com a câmara do telemóvel e cole aqui o texto (começa por A:).</p>
+    <textarea id="qr" spellcheck="false" autocomplete="off"></textarea>
+    <div class="actions">
+      <button type="button" class="primary" id="qr-go" data-t="check">Verificar</button>
+      <button type="button" id="qr-ex" data-t="example">Exemplo</button>
+    </div>
+    <div class="out" id="qr-out" aria-live="polite"></div>
+  </section>
+
+  <section role="tabpanel" id="p-atcud" aria-labelledby="t-atcud" hidden>
+    <label for="atcud">ATCUD</label>
+    <p class="hint" data-t="atcud_hint">Como vem impresso na fatura, por exemplo ATCUD:JJ3K7PQR-154.</p>
+    <input type="text" id="atcud" spellcheck="false" autocomplete="off">
+    <div class="row">
+      <div><label for="atcud-doc" data-t="doc_number">Número do documento (opcional)</label><input type="text" id="atcud-doc" placeholder="FS M2026/154" spellcheck="false" autocomplete="off"></div>
+      <div><label for="atcud-date" data-t="doc_date">Data do documento (opcional)</label><input type="text" id="atcud-date" placeholder="2026-03-14" spellcheck="false" autocomplete="off"></div>
+    </div>
+    <div class="actions"><button type="button" class="primary" id="atcud-go" data-t="check">Verificar</button></div>
+    <div class="out" id="atcud-out" aria-live="polite"></div>
+  </section>
+
+  <section role="tabpanel" id="p-nif" aria-labelledby="t-nif" hidden>
+    <label for="nif">NIF / NIPC</label>
+    <p class="hint" data-t="nif_hint">Nove algarismos; espaços, pontos e o prefixo PT são ignorados.</p>
+    <input type="text" id="nif" inputmode="numeric" spellcheck="false" autocomplete="off">
+    <div class="actions"><button type="button" class="primary" id="nif-go" data-t="check">Verificar</button></div>
+    <div class="out" id="nif-out" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <p data-t="limits">Não confirma que a fatura foi comunicada à AT, que a série existe ou que o NIF pertence a alguém: isso só a AT sabe. Não é aconselhamento fiscal.</p>
+    <p><span data-t="rules">Regras: especificações técnicas do código QR da AT, versão 1.1, e Portaria n.º 195/2020, verificadas a</span> <span id="checked"></span>. <a href="https://github.com/TheW2Collective/pt-fiscal-check" data-t="source">Código no GitHub</a> · MIT · <a href="https://thew2collective.com/">The W2 Collective</a></p>
+  </footer>
+</main>
+
+<script type="module">
+import * as F from './src/pt-fiscal-check.mjs';
+
+const EXAMPLE = 'A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40';
+const T = {
+  pt: { h1: 'Verificar NIF, ATCUD e código QR da fatura',
+    lead: 'Cole o texto do código QR de uma fatura portuguesa: lemos os campos de A a S e confirmamos o NIF, o ATCUD, as taxas de IVA e os totais. Tudo corre no seu navegador e nada é enviado.',
+    tab_qr: 'Código QR', qr_label: 'Texto do código QR', qr_hint: 'Leia o código com a câmara do telemóvel e cole aqui o texto (começa por A:).',
+    check: 'Verificar', example: 'Exemplo', atcud_hint: 'Como vem impresso na fatura, por exemplo ATCUD:JJ3K7PQR-154.',
+    doc_number: 'Número do documento (opcional)', doc_date: 'Data do documento (opcional)',
+    nif_hint: 'Nove algarismos; espaços, pontos e o prefixo PT são ignorados.',
+    limits: 'Não confirma que a fatura foi comunicada à AT, que a série existe ou que o NIF pertence a alguém: isso só a AT sabe. Não é aconselhamento fiscal.',
+    rules: 'Regras: especificações técnicas do código QR da AT, versão 1.1, e Portaria n.º 195/2020, verificadas a', source: 'Código no GitHub',
+    cols: ['Código', 'Campo', 'Valor', 'O que quer dizer'], level: { error: 'Erro', warning: 'Aviso', info: 'Nota' },
+    bad_date: 'A data deve ser AAAA-MM-DD ou AAAAMMDD.', written: 'Bem escrito', parts: 'Código da série {c}, documento {n}.' },
+  en: { h1: 'Check a Portuguese NIF, ATCUD and invoice QR code',
+    lead: 'Paste the text of a Portuguese invoice QR code: we read fields A to S and check the NIF, the ATCUD, the VAT rates and the totals. It all runs in your browser and nothing is sent.',
+    tab_qr: 'QR code', qr_label: 'Text of the QR code', qr_hint: 'Read the code with your phone camera and paste the text here (it starts with A:).',
+    check: 'Check', example: 'Example', atcud_hint: 'As printed on the invoice, for example ATCUD:JJ3K7PQR-154.',
+    doc_number: 'Document number (optional)', doc_date: 'Document date (optional)',
+    nif_hint: 'Nine digits; spaces, dots and the PT prefix are ignored.',
+    limits: 'It cannot confirm that the invoice was reported to the AT, that the series exists or whose NIF it is: only the AT knows. Not tax advice.',
+    rules: 'Rules: the AT QR code technical specifications, version 1.1, and Portaria 195/2020, checked on', source: 'Code on GitHub',
+    cols: ['Code', 'Field', 'Value', 'What it means'], level: { error: 'Error', warning: 'Warning', info: 'Note' },
+    bad_date: 'The date must be YYYY-MM-DD or YYYYMMDD.', written: 'Correctly written', parts: 'Series code {c}, document {n}.' },
+};
+let lang = 'pt';
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+
+function issuesList(issues) {
+  const order = { error: 0, warning: 1, info: 2 };
+  const ul = el('ul', 'issues');
+  [...issues].sort((a, b) => order[a.level] - order[b.level]).forEach((i) => {
+    const li = el('li', i.level);
+    li.append(el('strong', null, T[lang].level[i.level] + ': '), document.createTextNode(i[lang]));
+    ul.append(li);
+  });
+  return ul;
+}
+
+function head(out, issues) {
+  const errs = issues.some((i) => i.level === 'error');
+  out.append(el('p', 'summary ' + (errs ? 'error' : 'ok'), F.summary(issues, lang)));
+}
+
+function runQr() {
+  const out = $('qr-out'); out.replaceChildren();
+  const text = $('qr').value;
+  if (!text.trim()) return;
+  const r = F.checkQr(text);
+  head(out, r.issues);
+  if (r.named.length) {
+    const table = el('table'); const tr = el('tr');
+    T[lang].cols.forEach((c) => tr.append(el('th', null, c)));
+    const thead = el('thead'); thead.append(tr); table.append(thead);
+    const tb = el('tbody');
+    for (const [code, pt, en, value, mpt, men] of r.named) {
+      const row = el('tr');
+      const bad = r.issues.find((i) => i.field === code && i.level !== 'info');
+      row.append(el('td', bad ? bad.level : null, code), el('td', null, lang === 'pt' ? pt : en), el('td', 'v', value), el('td', null, lang === 'pt' ? mpt : men));
+      tb.append(row);
+    }
+    table.append(tb); out.append(table);
+  }
+  if (r.issues.length) out.append(issuesList(r.issues));
+}
+
+function runAtcud() {
+  const out = $('atcud-out'); out.replaceChildren();
+  const v = $('atcud').value; if (!v.trim()) return;
+  const dateRaw = $('atcud-date').value.trim();
+  if (dateRaw && !/^\d{4}-\d{2}-\d{2}$|^\d{8}$/.test(dateRaw)) { out.append(el('p', 'summary error', T[lang].bad_date)); return; }
+  const doc = $('atcud-doc').value.trim();
+  const r = F.checkAtcud(v, { docNumber: doc || undefined, docDate: dateRaw || undefined });
+  head(out, r.issues);
+  if (r.code) out.append(el('p', null, T[lang].parts.replace('{c}', r.code).replace('{n}', r.number)));
+  if (r.issues.length) out.append(issuesList(r.issues));
+}
+
+function runNif() {
+  const out = $('nif-out'); out.replaceChildren();
+  const v = $('nif').value; if (!v.trim()) return;
+  const r = F.describeNif(v);
+  out.append(el('p', 'summary ' + (r.ok ? 'ok' : 'error'), r.ok ? T[lang].written + ': ' + r[lang] : r[lang]));
+}
+
+function setLang(l) {
+  lang = l;
+  document.documentElement.lang = l === 'pt' ? 'pt-PT' : 'en';
+  document.querySelectorAll('[data-t]').forEach((n) => { n.textContent = T[l][n.dataset.t]; });
+  document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  document.title = T[l].h1 + ' | pt-fiscal-check';
+  const [y, m, d] = F.CHECKED.split('-');
+  $('checked').textContent = l === 'pt' ? `${d}/${m}/${y}` : `${+d} ${['January','February','March','April','May','June','July','August','September','October','November','December'][m - 1]} ${y}`;
+  for (const [id, fn] of [['qr-out', runQr], ['atcud-out', runAtcud], ['nif-out', runNif]]) if ($(id).childNodes.length) fn();
+}
+
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+function selectTab(t) {
+  tabs.forEach((x) => { const on = x === t; x.setAttribute('aria-selected', String(on)); x.tabIndex = on ? 0 : -1; $(x.getAttribute('aria-controls')).hidden = !on; });
+  t.focus();
+}
+tabs.forEach((t, i) => {
+  t.addEventListener('click', () => selectTab(t));
+  t.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') selectTab(tabs[(i + 1) % tabs.length]);
+    if (e.key === 'ArrowLeft') selectTab(tabs[(i + tabs.length - 1) % tabs.length]);
+  });
+});
+document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
+$('qr-go').addEventListener('click', runQr);
+$('qr-ex').addEventListener('click', () => { $('qr').value = EXAMPLE; runQr(); });
+$('atcud-go').addEventListener('click', runAtcud);
+$('nif-go').addEventListener('click', runNif);
+for (const [id, fn] of [['atcud', runAtcud], ['atcud-doc', runAtcud], ['atcud-date', runAtcud], ['nif', runNif]]) $(id).addEventListener('keydown', (e) => { if (e.key === 'Enter') fn(); });
+if (navigator.language && !navigator.language.toLowerCase().startsWith('pt')) setLang('en'); else setLang('pt');
+</script>
+</body>
+</html>

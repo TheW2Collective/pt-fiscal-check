@@ -1,0 +1,7155 @@
+[
+ {
+  "name": "AT ex.1 invoice, 3 regions",
+  "text": "A:123456789*B:999999990*C:PT*D:FT*E:N*F:20191231*G:FT AB2019/0035*H:CSDF7T5H-0035*I1:PT*I2:12000.00*I3:15000.00*I4:900.00*I5:50000.00*I6:6500.00*I7:80000.00*I8:18400.00*J1:PT-AC*J2:10000.00*J3:25000.56*J4:1000.02*J5:75000.00*J6:6750.00*J7:100000.00*J8:18000.00*K1:PT-MA*K2:5000.00*K3:12500.00*K4:625.00*K5:25000.00*K6:3000.00*K7:40000.00*K8:8800.00*L:100.00*M:25.00*N:64000.02*O:513600.58*P:100.00*Q:kLp0*R:9999*S:TB;PT00000000000000000000000;513500.58",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "F",
+    "pre-qr",
+    "F: documento anterior a 2021, quando o código QR passou a ser obrigatório.",
+    "F: the document is from before 2021, when the QR code became compulsory."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "123456789",
+    "Pessoa singular",
+    "Individual"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20191231",
+    "31/12/2019",
+    "31/12/2019"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT AB2019/0035",
+    "Número sequencial 0035",
+    "Sequential number 0035"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "CSDF7T5H-0035",
+    "Código da série CSDF7T5H, documento 0035",
+    "Series code CSDF7T5H, document 0035"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT",
+    "Continente",
+    "Mainland Portugal"
+   ],
+   [
+    "I2",
+    "Base isenta de IVA",
+    "VAT-exempt base",
+    "12000.00",
+    "",
+    ""
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "15000.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "900.00",
+    "",
+    ""
+   ],
+   [
+    "I5",
+    "Base à taxa intermédia",
+    "Base at the intermediate rate",
+    "50000.00",
+    "",
+    ""
+   ],
+   [
+    "I6",
+    "IVA à taxa intermédia",
+    "VAT at the intermediate rate",
+    "6500.00",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "80000.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "18400.00",
+    "",
+    ""
+   ],
+   [
+    "J1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-AC",
+    "Açores",
+    "Azores"
+   ],
+   [
+    "J2",
+    "Base isenta de IVA",
+    "VAT-exempt base",
+    "10000.00",
+    "",
+    ""
+   ],
+   [
+    "J3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "25000.56",
+    "",
+    ""
+   ],
+   [
+    "J4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "1000.02",
+    "",
+    ""
+   ],
+   [
+    "J5",
+    "Base à taxa intermédia",
+    "Base at the intermediate rate",
+    "75000.00",
+    "",
+    ""
+   ],
+   [
+    "J6",
+    "IVA à taxa intermédia",
+    "VAT at the intermediate rate",
+    "6750.00",
+    "",
+    ""
+   ],
+   [
+    "J7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "100000.00",
+    "",
+    ""
+   ],
+   [
+    "J8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "18000.00",
+    "",
+    ""
+   ],
+   [
+    "K1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "K2",
+    "Base isenta de IVA",
+    "VAT-exempt base",
+    "5000.00",
+    "",
+    ""
+   ],
+   [
+    "K3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "12500.00",
+    "",
+    ""
+   ],
+   [
+    "K4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "625.00",
+    "",
+    ""
+   ],
+   [
+    "K5",
+    "Base à taxa intermédia",
+    "Base at the intermediate rate",
+    "25000.00",
+    "",
+    ""
+   ],
+   [
+    "K6",
+    "IVA à taxa intermédia",
+    "VAT at the intermediate rate",
+    "3000.00",
+    "",
+    ""
+   ],
+   [
+    "K7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "40000.00",
+    "",
+    ""
+   ],
+   [
+    "K8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "8800.00",
+    "",
+    ""
+   ],
+   [
+    "L",
+    "Não sujeito / não tributável em IVA / outras situações",
+    "Not subject to VAT / other",
+    "100.00",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "25.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "64000.02",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "513600.58",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "100.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "kLp0",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "9999",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "TB;PT00000000000000000000000;513500.58",
+    "Transferência bancária",
+    "Bank transfer"
+   ]
+  ]
+ },
+ {
+  "name": "AT ex.2 simplified invoice",
+  "text": "A:123456789*B:999999990*C:PT*D:FS*E:N*F:20190812*G:FS CDVF/12345*H:CDF7T5HD-12345*I1:PT*I7:0.65*I8:0.15*N:0.15*O:0.80*Q:YhGV*R:9999*S:NU;0.80",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "F",
+    "pre-qr",
+    "F: documento anterior a 2021, quando o código QR passou a ser obrigatório.",
+    "F: the document is from before 2021, when the QR code became compulsory."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "123456789",
+    "Pessoa singular",
+    "Individual"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20190812",
+    "12/08/2019",
+    "12/08/2019"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS CDVF/12345",
+    "Número sequencial 12345",
+    "Sequential number 12345"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "CDF7T5HD-12345",
+    "Código da série CDF7T5HD, documento 12345",
+    "Series code CDF7T5HD, document 12345"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT",
+    "Continente",
+    "Mainland Portugal"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "0.65",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "0.15",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "0.15",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "0.80",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "YhGV",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "9999",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;0.80",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "AT ex.3 pro forma",
+  "text": "A:500000000*B:123456789*C:PT*D:PF*E:N*F:20190123*G:PF G2019CB/145789*H:HB6FT7RV-145789*I1:PT*I2:12345.34*I3:12532.65*I4:751.96*I5:52789.00*I6:6862.57*I7:32425.69*I8:7457.91*N:15072.44*O:125165.12*Q:r/fY*R:9999",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "F",
+    "pre-qr",
+    "F: documento anterior a 2021, quando o código QR passou a ser obrigatório.",
+    "F: the document is from before 2021, when the QR code became compulsory."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "500000000",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "123456789",
+    "Pessoa singular",
+    "Individual"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "PF",
+    "Fatura pró-forma",
+    "Pro forma invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20190123",
+    "23/01/2019",
+    "23/01/2019"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "PF G2019CB/145789",
+    "Número sequencial 145789",
+    "Sequential number 145789"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "HB6FT7RV-145789",
+    "Código da série HB6FT7RV, documento 145789",
+    "Series code HB6FT7RV, document 145789"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT",
+    "Continente",
+    "Mainland Portugal"
+   ],
+   [
+    "I2",
+    "Base isenta de IVA",
+    "VAT-exempt base",
+    "12345.34",
+    "",
+    ""
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "12532.65",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "751.96",
+    "",
+    ""
+   ],
+   [
+    "I5",
+    "Base à taxa intermédia",
+    "Base at the intermediate rate",
+    "52789.00",
+    "",
+    ""
+   ],
+   [
+    "I6",
+    "IVA à taxa intermédia",
+    "VAT at the intermediate rate",
+    "6862.57",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "32425.69",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "7457.91",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "15072.44",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "125165.12",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "r/fY",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "9999",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "AT ex.4 transport document",
+  "text": "A:500000000*B:123456789*C:PT*D:GT*E:N*F:20190720*G:GT G234CB/50987*H:GTVX4Y8B-50987*I1:0*N:0.00*O:0.00*Q:5uIg*R:9999",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "F",
+    "pre-qr",
+    "F: documento anterior a 2021, quando o código QR passou a ser obrigatório.",
+    "F: the document is from before 2021, when the QR code became compulsory."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "500000000",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "123456789",
+    "Pessoa singular",
+    "Individual"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "GT",
+    "Guia de transporte",
+    "Transport document"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20190720",
+    "20/07/2019",
+    "20/07/2019"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "GT G234CB/50987",
+    "Número sequencial 50987",
+    "Sequential number 50987"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "GTVX4Y8B-50987",
+    "Código da série GTVX4Y8B, documento 50987",
+    "Series code GTVX4Y8B, document 50987"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "0",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "0.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "0.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "5uIg",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "9999",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "AT ex.5 French VAT",
+  "text": "A:123456789*B:4443332215*C:FR*D:FT*E:N*F:20190526*G:ABC BNH/4561*H:DK5ZJ2HN-4561*I1:FR*I7:100.00*I8:20.00*N:20.00*O:120.00*Q:YJRE*R:9999",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "F",
+    "pre-qr",
+    "F: documento anterior a 2021, quando o código QR passou a ser obrigatório.",
+    "F: the document is from before 2021, when the QR code became compulsory."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "123456789",
+    "Pessoa singular",
+    "Individual"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "4443332215",
+    "",
+    ""
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "FR",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20190526",
+    "26/05/2019",
+    "26/05/2019"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "ABC BNH/4561",
+    "Número sequencial 4561",
+    "Sequential number 4561"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "DK5ZJ2HN-4561",
+    "Código da série DK5ZJ2HN, documento 4561",
+    "Series code DK5ZJ2HN, document 4561"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "FR",
+    "FR",
+    "FR"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "100.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "20.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "20.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "120.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "YJRE",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "9999",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "AT ex.6 tax-only debit note, Madeira",
+  "text": "A:123456789*B:500000000*C:PT*D:ND*E:N*F:20190216*G:M1F KLG/6145*H:RQD8L6DG-6145*I1:PT-MA*I6:26.50*N:26.50*O:26.50*Q:h1rB*R:9999",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "F",
+    "pre-qr",
+    "F: documento anterior a 2021, quando o código QR passou a ser obrigatório.",
+    "F: the document is from before 2021, when the QR code became compulsory."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "123456789",
+    "Pessoa singular",
+    "Individual"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "500000000",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "ND",
+    "Nota de débito",
+    "Debit note"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20190216",
+    "16/02/2019",
+    "16/02/2019"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "M1F KLG/6145",
+    "Número sequencial 6145",
+    "Sequential number 6145"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "RQD8L6DG-6145",
+    "Código da série RQD8L6DG, documento 6145",
+    "Series code RQD8L6DG, document 6145"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I6",
+    "IVA à taxa intermédia",
+    "VAT at the intermediate rate",
+    "26.50",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "26.50",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "26.50",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "h1rB",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "9999",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "AT ex.7 margin scheme, Azores",
+  "text": "A:500000000*B:123456789*C:PT*D:FT*E:N*F:20191124*G:NF 19A/789145*H:JL9DS4TT-789145*I1:PT-AC*I7:50.00*I8:9.00*L:1000.00*N:9.00*O:1059.00*Q:d8/K*R:9999",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "F",
+    "pre-qr",
+    "F: documento anterior a 2021, quando o código QR passou a ser obrigatório.",
+    "F: the document is from before 2021, when the QR code became compulsory."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "500000000",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "123456789",
+    "Pessoa singular",
+    "Individual"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20191124",
+    "24/11/2019",
+    "24/11/2019"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "NF 19A/789145",
+    "Número sequencial 789145",
+    "Sequential number 789145"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JL9DS4TT-789145",
+    "Código da série JL9DS4TT, documento 789145",
+    "Series code JL9DS4TT, document 789145"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-AC",
+    "Açores",
+    "Azores"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "50.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "9.00",
+    "",
+    ""
+   ],
+   [
+    "L",
+    "Não sujeito / não tributável em IVA / outras situações",
+    "Not subject to VAT / other",
+    "1000.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "9.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "1059.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "d8/K",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "9999",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "AT ex.4 as printed (spaces after colons) -> warnings only",
+  "text": "A: 500000000*B: 123456789*C: PT*D: GT*E: N*F: 20190720*G: GT G234CB/50987*H: GTVX4Y8B-50987*I1: 0*N: 0.00*O: 0.00*Q: 5uIg*R: 9999",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "A",
+    "spaces",
+    "A: espaços a mais à volta do valor (a especificação não os admite).",
+    "A: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "B",
+    "spaces",
+    "B: espaços a mais à volta do valor (a especificação não os admite).",
+    "B: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "C",
+    "spaces",
+    "C: espaços a mais à volta do valor (a especificação não os admite).",
+    "C: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "D",
+    "spaces",
+    "D: espaços a mais à volta do valor (a especificação não os admite).",
+    "D: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "E",
+    "spaces",
+    "E: espaços a mais à volta do valor (a especificação não os admite).",
+    "E: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "F",
+    "spaces",
+    "F: espaços a mais à volta do valor (a especificação não os admite).",
+    "F: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "G",
+    "spaces",
+    "G: espaços a mais à volta do valor (a especificação não os admite).",
+    "G: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "H",
+    "spaces",
+    "H: espaços a mais à volta do valor (a especificação não os admite).",
+    "H: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "I1",
+    "spaces",
+    "I1: espaços a mais à volta do valor (a especificação não os admite).",
+    "I1: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "N",
+    "spaces",
+    "N: espaços a mais à volta do valor (a especificação não os admite).",
+    "N: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "O",
+    "spaces",
+    "O: espaços a mais à volta do valor (a especificação não os admite).",
+    "O: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "Q",
+    "spaces",
+    "Q: espaços a mais à volta do valor (a especificação não os admite).",
+    "Q: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "warning",
+    "R",
+    "spaces",
+    "R: espaços a mais à volta do valor (a especificação não os admite).",
+    "R: extra spaces around the value (the specification allows none)."
+   ],
+   [
+    "info",
+    "F",
+    "pre-qr",
+    "F: documento anterior a 2021, quando o código QR passou a ser obrigatório.",
+    "F: the document is from before 2021, when the QR code became compulsory."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "500000000",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "123456789",
+    "Pessoa singular",
+    "Individual"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "GT",
+    "Guia de transporte",
+    "Transport document"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20190720",
+    "20/07/2019",
+    "20/07/2019"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "GT G234CB/50987",
+    "Número sequencial 50987",
+    "Sequential number 50987"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "GTVX4Y8B-50987",
+    "Código da série GTVX4Y8B, documento 50987",
+    "Series code GTVX4Y8B, document 50987"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "0",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "0.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "0.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "5uIg",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "9999",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M1 Madeira cafe, 4 % and 22 %, all correct",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M2 mainland 23 % on a Madeira invoice -> rate warning",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.30*N:2.50*O:17.50*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "I8",
+    "rate",
+    "I8: 2.30 € de IVA sobre 10.00 € dá 23.0 %; a taxa normal na Madeira nessa data era 22 % (2.20 €).",
+    "I8: 2.30 € of VAT on 10.00 € is 23.0 %; the standard rate in Madeira on that date was 22 % (2.20 €)."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.30",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.50",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.50",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M3 total taxes do not add up -> N error",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.50*O:17.50*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "N",
+    "n-sum",
+    "N: o total de impostos é 2.50 €, mas o IVA (2.40 €) mais o selo (0.00 €) dá 2.40 €.",
+    "N: total taxes are 2.50 €, but the VAT (2.40 €) plus stamp duty (0.00 €) is 2.40 €."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.50",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.50",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M4 total one cent off -> warning",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.41*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "O",
+    "o-sum",
+    "O: o total é 17.41 €, mas bases (15.00 €) + não sujeito (0.00 €) + impostos (2.40 €) dá 17.40 €.",
+    "O: the total is 17.41 €, but bases (15.00 €) + not subject (0.00 €) + taxes (2.40 €) is 17.40 €."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.41",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M5 total one euro off -> error",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:18.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "O",
+    "o-sum",
+    "O: o total é 18.40 €, mas bases (15.00 €) + não sujeito (0.00 €) + impostos (2.40 €) dá 17.40 €.",
+    "O: the total is 18.40 €, but bases (15.00 €) + not subject (0.00 €) + taxes (2.40 €) is 17.40 €."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "18.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M6 ATCUD number is not the document number",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-155*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "H",
+    "atcud-seq",
+    "H: o número no ATCUD (155) não é o número do documento (154).",
+    "H: the number in the ATCUD (155) is not the document number (154)."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-155",
+    "Código da série JJ3K7PQR, documento 155",
+    "Series code JJ3K7PQR, document 155"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M7a ATCUD \"0\" in 2026 -> error",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:0*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "H",
+    "atcud-zero",
+    "H: ATCUD \"0\" só era aceite antes de 2023; desde 1 de janeiro de 2023 é obrigatório.",
+    "H: an ATCUD of \"0\" was only accepted before 2023; it has been compulsory since 1 January 2023."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "0",
+    "",
+    ""
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M7b ATCUD \"0\" in 2022 -> accepted",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20220610*G:FS M2022/154*H:0*I1:PT-MA*I3:5.00*I4:0.25*I7:10.00*I8:2.20*N:2.45*O:17.45*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "H",
+    "atcud-zero-ok",
+    "H: ATCUD \"0\", aceite antes de 2023.",
+    "H: ATCUD \"0\", accepted before 2023."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20220610",
+    "10/06/2022",
+    "10/06/2022"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2022/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "0",
+    "",
+    ""
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.25",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.45",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.45",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M8a \"ATCUD:\" inside H",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:ATCUD:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "H",
+    "atcud-label",
+    "H: no código QR vai só o código, sem \"ATCUD:\".",
+    "H: the QR carries only the code, without \"ATCUD:\"."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "ATCUD:JJ3K7PQR-154",
+    "",
+    ""
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M8b validation code too short",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:ABC-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "H",
+    "atcud-short",
+    "H: o código de validação tem 3 carateres; tem no mínimo 8.",
+    "H: the validation code has 3 characters; it has at least 8."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "ABC-154",
+    "Código da série ABC, documento 154",
+    "Series code ABC, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M9 issuer NIF fails the check digit",
+  "text": "A:512345679*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "A",
+    "nif-check",
+    "A: \"512345679\" não é um NIF válido: o último algarismo (dígito de controlo) não confere.",
+    "A: \"512345679\" is not a valid NIF: the last digit (check digit) does not match."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345679",
+    "",
+    ""
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M10 buyer NIF fails",
+  "text": "A:512345678*B:599999994*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "B",
+    "nif-check",
+    "B: \"599999994\" não é um NIF válido: o último algarismo (dígito de controlo) não confere.",
+    "B: \"599999994\" is not a valid NIF: the last digit (check digit) does not match."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999994",
+    "",
+    ""
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M11 foreign buyer number with country prefix",
+  "text": "A:512345678*B:ESB12345678*C:ES*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "B",
+    "prefix",
+    "B: o número começa por \"ES\"; a AT pede-o sem o prefixo do país.",
+    "B: the number starts with \"ES\"; the AT asks for it without the country prefix."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "ESB12345678",
+    "",
+    ""
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "ES",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M12 required field Q missing",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "Q",
+    "missing",
+    "Falta o campo obrigatório Q (4 carateres do hash).",
+    "The required field Q (4 characters of the hash) is missing."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M13 comma as decimal separator",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10,00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "I7",
+    "money",
+    "I7: \"10,00\" não é um montante válido. Use ponto decimal, duas casas e sem separador de milhares.",
+    "I7: \"10,00\" is not a valid amount. Use a decimal point, two decimals and no thousands separator."
+   ],
+   [
+    "error",
+    "O",
+    "o-sum",
+    "O: o total é 17.40 €, mas bases (5.00 €) + não sujeito (0.00 €) + impostos (2.40 €) dá 7.40 €.",
+    "O: the total is 17.40 €, but bases (5.00 €) + not subject (0.00 €) + taxes (2.40 €) is 7.40 €."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10,00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M14 wrong region code",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MD*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "I1",
+    "region",
+    "I1: \"PT-MD\" não é um espaço fiscal (por exemplo PT, PT-AC, PT-MA).",
+    "I1: \"PT-MD\" is not a tax region (for example PT, PT-AC, PT-MA)."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MD",
+    "",
+    ""
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M15 fields out of order",
+  "text": "B:999999990*A:512345678*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    null,
+    "order",
+    "Os campos não estão pela ordem da tabela da AT (A, B, C ... S).",
+    "The fields are not in the AT table order (A, B, C ... S)."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M16 unknown code",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40*T:1",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "T",
+    "unknown",
+    "\"T\" não é um código da especificação da AT.",
+    "\"T\" is not a code in the AT specification."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M17 duplicate field",
+  "text": "A:512345678*B:999999990*C:PT*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "C",
+    "duplicate",
+    "C aparece duas vezes.",
+    "C appears twice."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M18 status T on an invoice",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:T*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "E",
+    "status",
+    "E: \"T\" não é um estado válido para fatura simplificada.",
+    "E: \"T\" is not a valid status for a simplified invoice."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "T",
+    "",
+    ""
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M19 line breaks in the paste are ignored",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:\n20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3\r\n:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M20a Madeira 5 % before 1 Oct 2024",
+  "text": "A:599999993*B:500000000*C:PT*D:FT*E:N*F:20240915*G:FT A2024/88*H:KQ2W8ZX4-88*I1:PT-MA*I3:100.00*I4:5.00*N:5.00*O:105.00*Q:Zz9+*R:321",
+  "today": "2026-12-24",
+  "issues": [],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "500000000",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20240915",
+    "15/09/2024",
+    "15/09/2024"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2024/88",
+    "Número sequencial 88",
+    "Sequential number 88"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "KQ2W8ZX4-88",
+    "Código da série KQ2W8ZX4, documento 88",
+    "Series code KQ2W8ZX4, document 88"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "100.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "105.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Zz9+",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "321",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M20b Madeira 5 % after 1 Oct 2024 -> warning",
+  "text": "A:599999993*B:500000000*C:PT*D:FT*E:N*F:20241015*G:FT A2024/88*H:KQ2W8ZX4-88*I1:PT-MA*I3:100.00*I4:5.00*N:5.00*O:105.00*Q:Zz9+*R:321",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "I4",
+    "rate",
+    "I4: 5.00 € de IVA sobre 100.00 € dá 5.0 %; a taxa reduzida na Madeira nessa data era 4 % (4.00 €).",
+    "I4: 5.00 € of VAT on 100.00 € is 5.0 %; the reduced rate in Madeira on that date was 4 % (4.00 €)."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "500000000",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20241015",
+    "15/10/2024",
+    "15/10/2024"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2024/88",
+    "Número sequencial 88",
+    "Sequential number 88"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "KQ2W8ZX4-88",
+    "Código da série KQ2W8ZX4, documento 88",
+    "Series code KQ2W8ZX4, document 88"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "100.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "105.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Zz9+",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "321",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M21 simplified invoice over 1000 €",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I7:1000.00*I8:220.00*N:220.00*O:1220.00*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "O",
+    "fs-limit",
+    "Fatura simplificada acima de 1000 €: só é admitida a quem está isento pelo art. 53.º do CIVA (art. 40.º n.º 1 c), redação do DL 35/2025).",
+    "Simplified invoice over 1000 €: only allowed for a seller exempt under VAT Code art. 53 (art. 40(1)(c), as worded by DL 35/2025)."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "1000.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "220.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "220.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "1220.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M22 simplified invoice 305 € -> info only",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I7:250.00*I8:55.00*N:55.00*O:305.00*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "info",
+    "O",
+    "fs-retail",
+    "Fatura simplificada entre 100 € e 1000 €: só para vendas de bens a retalho a particulares, ou por isentos do art. 53.º (art. 40.º n.º 1).",
+    "Simplified invoice between 100 € and 1000 €: only for retail sales of goods to consumers, or by art. 53 exempt sellers (art. 40(1))."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "250.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "55.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "55.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "305.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "M23 stamp duty and withholding",
+  "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:50.00*Q:Qw/e*R:1234",
+  "today": "2026-12-24",
+  "issues": [],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20261201",
+    "01/12/2026",
+    "01/12/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2026/7",
+    "Número sequencial 7",
+    "Sequential number 7"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "PL4M2N8Q-7",
+    "Código da série PL4M2N8Q, documento 7",
+    "Series code PL4M2N8Q, document 7"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "200.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "44.00",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "8.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "52.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "252.00",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "50.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Qw/e",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M24 withholding larger than the total",
+  "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:300.00*Q:Qw/e*R:1234",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "P",
+    "withholding",
+    "P: a retenção na fonte é maior do que o total do documento.",
+    "P: the withholding tax is larger than the document total."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20261201",
+    "01/12/2026",
+    "01/12/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2026/7",
+    "Número sequencial 7",
+    "Sequential number 7"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "PL4M2N8Q-7",
+    "Código da série PL4M2N8Q, documento 7",
+    "Series code PL4M2N8Q, document 7"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "200.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "44.00",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "8.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "52.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "252.00",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "300.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Qw/e",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M25 VAT with no base on an invoice",
+  "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I8:44.00*M:8.00*N:52.00*O:52.00*P:50.00*Q:Qw/e*R:1234",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "I7",
+    "base-missing",
+    "Há IVA à taxa normal (I8) sem a base (I7); só é normal numa nota de débito que corrige o imposto.",
+    "There is VAT at the standard rate (I8) with no base (I7); that is only normal on a debit note correcting the tax."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20261201",
+    "01/12/2026",
+    "01/12/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2026/7",
+    "Número sequencial 7",
+    "Sequential number 7"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "PL4M2N8Q-7",
+    "Código da série PL4M2N8Q, documento 7",
+    "Series code PL4M2N8Q, document 7"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "44.00",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "8.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "52.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "52.00",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "50.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Qw/e",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M26 I1:0 with amounts",
+  "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:0*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:50.00*Q:Qw/e*R:1234",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "I1",
+    "region-zero",
+    "I1:0 indica documento sem IVA discriminado; não pode haver bases nem IVA.",
+    "I1:0 means a document with no VAT shown; there can be no bases or VAT."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20261201",
+    "01/12/2026",
+    "01/12/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2026/7",
+    "Número sequencial 7",
+    "Sequential number 7"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "PL4M2N8Q-7",
+    "Código da série PL4M2N8Q, documento 7",
+    "Series code PL4M2N8Q, document 7"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "0",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "200.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "44.00",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "8.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "52.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "252.00",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "50.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Qw/e",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M27 future date",
+  "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261225*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:50.00*Q:Qw/e*R:1234",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "F",
+    "future",
+    "F: a data do documento é futura.",
+    "F: the document date is in the future."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20261225",
+    "25/12/2026",
+    "25/12/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2026/7",
+    "Número sequencial 7",
+    "Sequential number 7"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "PL4M2N8Q-7",
+    "Código da série PL4M2N8Q, documento 7",
+    "Series code PL4M2N8Q, document 7"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "200.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "44.00",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "8.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "52.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "252.00",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "50.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Qw/e",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M28 bad document number",
+  "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT-A2026-7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:252.00*P:50.00*Q:Qw/e*R:1234",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "G",
+    "docno",
+    "G: o número deve ter a forma \"TIPO SÉRIE/NÚMERO\", por exemplo \"FT A2026/12\".",
+    "G: the number must look like \"TYPE SERIES/NUMBER\", for example \"FT A2026/12\"."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20261201",
+    "01/12/2026",
+    "01/12/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT-A2026-7",
+    "",
+    ""
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "PL4M2N8Q-7",
+    "Código da série PL4M2N8Q, documento 7",
+    "Series code PL4M2N8Q, document 7"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "200.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "44.00",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "8.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "52.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "252.00",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "50.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Qw/e",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M29 same region twice",
+  "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*J1:PT-MA*J7:10.00*J8:2.20*M:8.00*N:54.20*O:264.20*P:50.00*Q:Qw/e*R:1234",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "J1",
+    "region-dup",
+    "J1: o espaço fiscal PT-MA já aparece noutro bloco.",
+    "J1: the tax region PT-MA already appears in another block."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20261201",
+    "01/12/2026",
+    "01/12/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2026/7",
+    "Número sequencial 7",
+    "Sequential number 7"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "PL4M2N8Q-7",
+    "Código da série PL4M2N8Q, documento 7",
+    "Series code PL4M2N8Q, document 7"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "200.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "44.00",
+    "",
+    ""
+   ],
+   [
+    "J1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "J7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "J8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "8.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "54.20",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "264.20",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "50.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Qw/e",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "M30 empty paste",
+  "text": "   ",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    null,
+    "empty",
+    "Cole o texto do código QR.",
+    "Paste the text of the QR code."
+   ]
+  ],
+  "named": []
+ },
+ {
+  "name": "M31 thousands separator",
+  "text": "A:512345678*B:599999993*C:PT*D:FT*E:N*F:20261201*G:FT A2026/7*H:PL4M2N8Q-7*I1:PT-MA*I7:200.00*I8:44.00*M:8.00*N:52.00*O:1,252.00*P:50.00*Q:Qw/e*R:1234",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "O",
+    "money",
+    "O: \"1,252.00\" não é um montante válido. Use ponto decimal, duas casas e sem separador de milhares.",
+    "O: \"1,252.00\" is not a valid amount. Use a decimal point, two decimals and no thousands separator."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "599999993",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FT",
+    "Fatura",
+    "Invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20261201",
+    "01/12/2026",
+    "01/12/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FT A2026/7",
+    "Número sequencial 7",
+    "Sequential number 7"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "PL4M2N8Q-7",
+    "Código da série PL4M2N8Q, documento 7",
+    "Series code PL4M2N8Q, document 7"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "200.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "44.00",
+    "",
+    ""
+   ],
+   [
+    "M",
+    "Imposto do Selo",
+    "Stamp duty",
+    "8.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "52.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "1,252.00",
+    "",
+    ""
+   ],
+   [
+    "P",
+    "Retenção na fonte",
+    "Withholding tax",
+    "50.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "Qw/e",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "name": "R1 total taxes one cent off -> warning",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.41*O:17.41*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "N",
+    "n-sum",
+    "N: o total de impostos é 2.41 €, mas o IVA (2.40 €) mais o selo (0.00 €) dá 2.40 €.",
+    "N: total taxes are 2.41 €, but the VAT (2.40 €) plus stamp duty (0.00 €) is 2.40 €."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.41",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.41",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "R2a fullwidth digits in the NIF",
+  "text": "A:５１２３４５６７８*B:999999990*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "A",
+    "nif-format",
+    "A: \"５１２３４５６７８\" não é um NIF válido: não tem 9 algarismos.",
+    "A: \"５１２３４５６７８\" is not a valid NIF: does not have 9 digits."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "５１２３４５６７８",
+    "",
+    ""
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "R2b Arabic-Indic digits in the date",
+  "text": "A:512345678*B:999999990*C:PT*D:FS*E:N*F:٢٠٢٦٠٣١٤*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I3:5.00*I4:0.20*I7:10.00*I8:2.20*N:2.40*O:17.40*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "error",
+    "F",
+    "date",
+    "F: \"٢٠٢٦٠٣١٤\" não é uma data AAAAMMDD válida.",
+    "F: \"٢٠٢٦٠٣١٤\" is not a valid YYYYMMDD date."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "999999990",
+    "Consumidor final (sem NIF)",
+    "Final consumer (no tax number)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "٢٠٢٦٠٣١٤",
+    "",
+    ""
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I3",
+    "Base à taxa reduzida",
+    "Base at the reduced rate",
+    "5.00",
+    "",
+    ""
+   ],
+   [
+    "I4",
+    "IVA à taxa reduzida",
+    "VAT at the reduced rate",
+    "0.20",
+    "",
+    ""
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "10.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "2.20",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "2.40",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "17.40",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "name": "R3 simplified invoice 305 € to a company",
+  "text": "A:512345678*B:500000000*C:PT*D:FS*E:N*F:20260314*G:FS M2026/154*H:JJ3K7PQR-154*I1:PT-MA*I7:250.00*I8:55.00*N:55.00*O:305.00*Q:aB3x*R:1234*S:NU;17.40",
+  "today": "2026-12-24",
+  "issues": [
+   [
+    "warning",
+    "O",
+    "fs-business",
+    "Fatura simplificada acima de 100 € a uma empresa: o limite de 1000 € é só para vendas a retalho a particulares (art. 40.º n.º 1 a)).",
+    "Simplified invoice over 100 € to a company: the 1000 € limit is only for retail sales to consumers (art. 40(1)(a))."
+   ]
+  ],
+  "named": [
+   [
+    "A",
+    "NIF do emitente",
+    "Issuer NIF",
+    "512345678",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "B",
+    "NIF do adquirente",
+    "Buyer tax number",
+    "500000000",
+    "Pessoa coletiva (NIPC)",
+    "Company or other entity (NIPC)"
+   ],
+   [
+    "C",
+    "País do adquirente",
+    "Buyer country",
+    "PT",
+    "",
+    ""
+   ],
+   [
+    "D",
+    "Tipo de documento",
+    "Document type",
+    "FS",
+    "Fatura simplificada",
+    "Simplified invoice"
+   ],
+   [
+    "E",
+    "Estado do documento",
+    "Document status",
+    "N",
+    "Normal",
+    "Normal"
+   ],
+   [
+    "F",
+    "Data do documento",
+    "Document date",
+    "20260314",
+    "14/03/2026",
+    "14/03/2026"
+   ],
+   [
+    "G",
+    "Identificação única do documento",
+    "Document number",
+    "FS M2026/154",
+    "Número sequencial 154",
+    "Sequential number 154"
+   ],
+   [
+    "H",
+    "ATCUD",
+    "ATCUD",
+    "JJ3K7PQR-154",
+    "Código da série JJ3K7PQR, documento 154",
+    "Series code JJ3K7PQR, document 154"
+   ],
+   [
+    "I1",
+    "Espaço fiscal",
+    "Tax country region",
+    "PT-MA",
+    "Madeira",
+    "Madeira"
+   ],
+   [
+    "I7",
+    "Base à taxa normal",
+    "Base at the standard rate",
+    "250.00",
+    "",
+    ""
+   ],
+   [
+    "I8",
+    "IVA à taxa normal",
+    "VAT at the standard rate",
+    "55.00",
+    "",
+    ""
+   ],
+   [
+    "N",
+    "Total de impostos",
+    "Total taxes",
+    "55.00",
+    "",
+    ""
+   ],
+   [
+    "O",
+    "Total do documento com impostos",
+    "Document total with taxes",
+    "305.00",
+    "",
+    ""
+   ],
+   [
+    "Q",
+    "4 carateres do hash",
+    "4 characters of the hash",
+    "aB3x",
+    "",
+    ""
+   ],
+   [
+    "R",
+    "N.º do certificado do programa",
+    "Software certificate number",
+    "1234",
+    "",
+    ""
+   ],
+   [
+    "S",
+    "Outras informações",
+    "Other information",
+    "NU;17.40",
+    "Numerário",
+    "Cash"
+   ]
+  ]
+ }
+]
